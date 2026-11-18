@@ -9,3 +9,7 @@ logs/
 
 *.log
 *.backup
+website/world/tehran/scripts/multiplayer.backup.js
+server/server.js.backup-host
+website/world/tehran/azadi-backup.html
+website/world/tehran/index-backup.html
