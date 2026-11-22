@@ -19,6 +19,19 @@ body{margin:0;overflow:hidden;font-family:Tahoma}
 <body>
 
 
+
+<button id="toggleLights" style="position:fixed;right:24px;bottom:90px;z-index:20;padding:14px;background:#333;color:white;border:0;border-radius:12px;font-size:16px">چراغ خاموش</button>
+<div id="vehicleHUD" style="display:none;position:fixed;left:18px;top:18px;z-index:30;background:rgba(0,0,0,.78);color:white;padding:12px 16px;border-radius:12px;font-family:sans-serif;min-width:145px;line-height:2">
+  <div>سرعت: <span id="carSpeedHUD">۰</span> km/h</div>
+  <div>سوخت: <span id="carFuelHUD">۱۰۰</span>٪</div>
+  <div>سلامت: <span id="carHealthHUD">۱۰۰</span>٪</div>
+</div>
+<div id="indicatorControls" style="display:none;position:fixed;right:24px;bottom:155px;z-index:25;gap:8px">
+  <button id="leftIndicator" style="padding:12px;background:#555;color:white;border:0;border-radius:10px">راهنمای چپ</button>
+  <button id="rightIndicator" style="padding:12px;background:#555;color:white;border:0;border-radius:10px">راهنمای راست</button>
+  <button id="offIndicator" style="padding:12px;background:#333;color:white;border:0;border-radius:10px">خاموش</button>
+</div>
+<button id="enterCar" style="position:fixed;right:24px;bottom:30px;z-index:20;padding:14px;background:#1769aa;color:white;border:0;border-radius:12px;font-size:16px">سوار خودرو</button>
 <div id="joystick"><div id="stick"></div></div>
 <style>
 #joystick {
@@ -55,9 +68,81 @@ window.EmpireSystems = EmpireSystems;
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
 import { GLTFLoader } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js";
 import { createBuilding } from "./scripts/buildings.js";
+import { createTestCar } from "./scripts/test-car.js";
+import { createVehicle, enterVehicle, exitVehicle, toggleEngine, updateVehicle } from "./systems/vehicles/vehicles.js";
 import { EmpireMultiplayer } from "./scripts/multiplayer.js";
+import { addIranLand } from "../iran/scripts/map/iran-land.js";
+import { addProvinceBorders } from "../iran/scripts/map/province-borders.js";
+import { addIranCityCenters } from "../iran/scripts/map/city-centers.js";
+import { addOfficialCities } from "../iran/scripts/map/official-cities.js";
+import { addCityWorld } from "../iran/scripts/map/city-world.js";
+import { addIranRoads } from "../iran/scripts/map/roads.js";
 
 const scene=new THREE.Scene();
+const testCar = createTestCar(THREE, scene);
+const managedTestCar = createVehicle("خودروی تهران", "sedan", 4, 15);
+
+let isDriving = false;
+
+document.getElementById("enterCar").addEventListener("click", () => {
+  if (!isDriving) {
+    if (player.position.distanceTo(testCar.position) > 6) {
+      alert("به خودرو نزدیک شو.");
+      return;
+    }
+    if (!enterVehicle(managedTestCar.id)) {
+      alert("امکان ورود به خودرو وجود ندارد.");
+      return;
+    }
+    toggleEngine(managedTestCar.id);
+    isDriving = true;
+    document.getElementById("indicatorControls").style.display = "flex";
+    player.visible = false;
+    document.getElementById("enterCar").textContent = "پیاده شدن";
+  } else {
+    exitVehicle(managedTestCar.id);
+    testCar.userData.setIndicator("off");
+    document.getElementById("indicatorControls").style.display = "none";
+    document.getElementById("vehicleHUD").style.display = "none";
+    isDriving = false;
+    carSpeed = 0;
+    player.visible = true;
+    player.position.set(testCar.position.x + 2.5, 0, testCar.position.z);
+    document.getElementById("enterCar").textContent = "سوار خودرو";
+  }
+});
+
+function chooseIndicator(mode) {
+  if (!isDriving) return;
+  testCar.userData.setIndicator(mode);
+  document.getElementById("leftIndicator").style.background = mode === "left" ? "#d97706" : "#555";
+  document.getElementById("rightIndicator").style.background = mode === "right" ? "#d97706" : "#555";
+  document.getElementById("offIndicator").style.background = mode === "off" ? "#333" : "#555";
+}
+document.getElementById("leftIndicator").addEventListener("click", () => chooseIndicator("left"));
+document.getElementById("rightIndicator").addEventListener("click", () => chooseIndicator("right"));
+document.getElementById("offIndicator").addEventListener("click", () => chooseIndicator("off"));
+
+document.getElementById("toggleLights").addEventListener("click", () => {
+  const button = document.getElementById("toggleLights");
+
+  if (!isDriving) {
+    button.textContent = "ابتدا سوار شو";
+    return;
+  }
+
+  const isOn = testCar.userData.toggleHeadlights();
+  button.textContent = isOn ? "چراغ روشن" : "چراغ خاموش";
+});
+
+Promise.all([
+  addIranLand(scene),
+  addProvinceBorders(scene),
+  addIranCityCenters(scene),
+  addOfficialCities(scene),
+  addCityWorld(scene),
+  addIranRoads(scene)
+]).catch(error => console.error("خطای بارگذاری نقشه ایران:", error));
 scene.background=new THREE.Color(0x9fc9e8);
 
 const camera=new THREE.PerspectiveCamera(70,innerWidth/innerHeight,.1,1000);
@@ -659,12 +744,72 @@ function stopLook(e) {
 }
 renderer.domElement.addEventListener("pointerup",stopLook);
 renderer.domElement.addEventListener("pointercancel",stopLook);
+let carSpeed = 0;
+
+let indicatorBlinkState = false;
+let lastIndicatorBlink = 0;
+
+function updateIndicatorLights() {
+  const now = performance.now();
+
+  if (now - lastIndicatorBlink >= 500) {
+    indicatorBlinkState = !indicatorBlinkState;
+    lastIndicatorBlink = now;
+  }
+
+  const mode = testCar.userData.indicatorMode || "off";
+
+  for (let i = 0; i < (testCar.userData.indicators || []).length; i++) {
+    const indicator = testCar.userData.indicators[i];
+    const isLeft = i === 0;
+    const selected = mode === "left" ? isLeft :
+                     mode === "right" ? !isLeft : false;
+
+    indicator.material.color.setHex(
+      selected && indicatorBlinkState ? 0xff9900 : 0x552200
+    );
+  }
+}
 
 function animate(){
 requestAnimationFrame(animate);
+updateIndicatorLights();
 const speed = 0.13;
-player.position.x += (joyX*Math.cos(cameraYaw) + joyY*Math.sin(cameraYaw))*speed;
-player.position.z += (joyY*Math.cos(cameraYaw) - joyX*Math.sin(cameraYaw))*speed;
+if (isDriving) {
+  testCar.rotation.y -= joyX * Math.min(Math.abs(carSpeed) * 0.12, 0.035);
+  if (!managedTestCar.engineOn || managedTestCar.fuel <= 0 || managedTestCar.health <= 0) {
+    carSpeed = 0;
+  } else if (joyY > 0.08) {
+    carSpeed = Math.min(carSpeed + 0.003, 0.45);
+  } else if (joyY < -0.08) {
+    carSpeed = Math.max(carSpeed - 0.006, -0.18);
+  } else {
+    carSpeed *= 0.96;
+  }
+  const braking = joyY < -0.08 && carSpeed > 0;
+  for (const light of testCar.userData.brakeLights || []) {
+    light.material.color.setHex(braking ? 0xff2222 : 0x661111);
+  }
+  managedTestCar.speed = carSpeed * 100;
+  managedTestCar.position.x = testCar.position.x;
+  managedTestCar.position.z = testCar.position.z;
+  managedTestCar.rotation = testCar.rotation.y;
+  updateVehicle(managedTestCar.id, 1);
+  carSpeed = managedTestCar.speed / 100;
+  document.getElementById("carSpeedHUD").textContent = Math.round(Math.abs(carSpeed) * 100);
+  document.getElementById("carFuelHUD").textContent = Math.round(managedTestCar.fuel);
+  document.getElementById("carHealthHUD").textContent = Math.round(managedTestCar.health);
+  document.getElementById("vehicleHUD").style.display = "block";
+  testCar.position.x += Math.sin(testCar.rotation.y) * carSpeed;
+  testCar.position.z += Math.cos(testCar.rotation.y) * carSpeed;
+  for (const wheel of testCar.userData.wheels || []) {
+    wheel.rotation.x += carSpeed * 1.8;
+  }
+  player.position.copy(testCar.position);
+} else {
+  player.position.x += (joyX*Math.cos(cameraYaw) + joyY*Math.sin(cameraYaw))*speed;
+  player.position.z += (joyY*Math.cos(cameraYaw) - joyX*Math.sin(cameraYaw))*speed;
+}
 const movementAmount = Math.hypot(joyX, joyY);
 if (movementAmount < 0.12) {
   playPlayerAnimation("Idle");

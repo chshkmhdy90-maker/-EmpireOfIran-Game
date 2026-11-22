@@ -1,0 +1,22 @@
+{
+  "name": "امپراتوری ایران",
+  "english_name": "Empire of Iran",
+  "version": "0.1.0",
+  "status": "in-development",
+  "platforms": {
+    "android": true,
+    "windows": true
+  },
+  "features": [
+    "نقشه سه‌بعدی ایران",
+    "بازی آنلاین چندنفره",
+    "وسایل نقلیه",
+    "بانک و اقتصاد",
+    "پلیس و بیمارستان",
+    "گفت‌وگوی آنلاین"
+  ],
+  "downloads": {
+    "android": null,
+    "windows": null
+  }
+}

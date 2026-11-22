@@ -1,0 +1,257 @@
+{
+  "groups": [
+    {
+      "name": "baharestan",
+      "places": [
+        {
+          "name": "Bahārestān",
+          "province": "Isfahan",
+          "population": 106433,
+          "coordinates": [
+            51.77312,
+            32.48814
+          ]
+        },
+        {
+          "name": "Bahārestān",
+          "province": "Bushehr",
+          "population": 5989,
+          "coordinates": [
+            52.35359,
+            27.83163
+          ]
+        }
+      ]
+    },
+    {
+      "name": "davudabad",
+      "places": [
+        {
+          "name": "Dāvūdābād",
+          "province": "Tehran",
+          "population": 6399,
+          "coordinates": [
+            51.56111,
+            35.39861
+          ]
+        },
+        {
+          "name": "Dāvūdābād",
+          "province": "Markazi",
+          "population": 5491,
+          "coordinates": [
+            49.8556,
+            34.29394
+          ]
+        }
+      ]
+    },
+    {
+      "name": "eqbaliyeh",
+      "places": [
+        {
+          "name": "Eqbāliyeh",
+          "province": "Qazvin Province",
+          "population": 55066,
+          "coordinates": [
+            49.92499,
+            36.23081
+          ]
+        },
+        {
+          "name": "Eqbālīyeh",
+          "province": "Tehran",
+          "population": 36709,
+          "coordinates": [
+            51.5358,
+            35.3022
+          ]
+        }
+      ]
+    },
+    {
+      "name": "eslamabad",
+      "places": [
+        {
+          "name": "Eslāmābād",
+          "province": "Tehran",
+          "population": 9999,
+          "coordinates": [
+            51.51884,
+            35.56047
+          ]
+        },
+        {
+          "name": "Eslāmābād",
+          "province": "Khuzestan",
+          "population": 5298,
+          "coordinates": [
+            48.51573,
+            32.30304
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kahrizak",
+      "places": [
+        {
+          "name": "Kahrīzak",
+          "province": "Tehran",
+          "population": 37527,
+          "coordinates": [
+            51.84418,
+            35.3465
+          ]
+        },
+        {
+          "name": "Kahrīzak",
+          "province": "Tehran",
+          "population": 37527,
+          "coordinates": [
+            51.36052,
+            35.51718
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nasrabad",
+      "places": [
+        {
+          "name": "Naşrābād",
+          "province": "Razavi Khorasan",
+          "population": 7460,
+          "coordinates": [
+            60.31619,
+            35.41798
+          ]
+        },
+        {
+          "name": "Naşrābād",
+          "province": "Isfahan",
+          "population": 6425,
+          "coordinates": [
+            52.0632,
+            32.2795
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nosratabad",
+      "places": [
+        {
+          "name": "Noşratābād",
+          "province": "Qazvin Province",
+          "population": 13090,
+          "coordinates": [
+            50.10051,
+            36.16271
+          ]
+        },
+        {
+          "name": "Noşratābād",
+          "province": "Sistan and Baluchestan",
+          "population": 5238,
+          "coordinates": [
+            59.98055,
+            29.85895
+          ]
+        }
+      ]
+    },
+    {
+      "name": "parandak",
+      "places": [
+        {
+          "name": "Parandak",
+          "province": "Markazi",
+          "population": 6886,
+          "coordinates": [
+            50.68209,
+            35.36183
+          ]
+        },
+        {
+          "name": "Parandak",
+          "province": "Tehran",
+          "population": 5038,
+          "coordinates": [
+            51.0532,
+            35.512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "qoroq",
+      "places": [
+        {
+          "name": "Qoroq",
+          "province": "Mazandaran",
+          "population": 10704,
+          "coordinates": [
+            53.05488,
+            36.59053
+          ]
+        },
+        {
+          "name": "Qoroq",
+          "province": "Golestan",
+          "population": 6701,
+          "coordinates": [
+            54.71254,
+            36.88998
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sa'idabad",
+      "places": [
+        {
+          "name": "Sa‘īdābād",
+          "province": "Tehran",
+          "population": 16212,
+          "coordinates": [
+            51.1858,
+            35.6677
+          ]
+        },
+        {
+          "name": "Sa‘īdābād",
+          "province": "Tehran",
+          "population": 7200,
+          "coordinates": [
+            51.7014,
+            35.7338
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sharifabad",
+      "places": [
+        {
+          "name": "Sharīfābād",
+          "province": "Qazvin Province",
+          "population": 20347,
+          "coordinates": [
+            50.14999,
+            36.21167
+          ]
+        },
+        {
+          "name": "Sharīfābād",
+          "province": "Tehran",
+          "population": 8870,
+          "coordinates": [
+            51.78456,
+            35.42698
+          ]
+        }
+      ]
+    }
+  ]
+}

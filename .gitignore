@@ -13,3 +13,36 @@ website/world/tehran/scripts/multiplayer.backup.js
 server/server.js.backup-host
 website/world/tehran/azadi-backup.html
 website/world/tehran/index-backup.html
+
+# Build backups and temporary reports
+**/*backup*
+**/*.bak
+**/*.backup
+reports/
+**/*before-*
+**/*-before-*
+
+# Generated Android assets and build files
+/android/app/src/main/assets/
+/android/.gradle/
+/android/build/
+/android/app/build/
+/node_modules/
+/reports/
+
+/android/app/src/main/assets/public/world/iran/data/roads/iran-roads.geojson
+/android/app/src/main/assets/public/world/iran/data/roads/iran-drivable-roads.geojson
+/android/app/src/main/assets/public/world/iran/data/roads/iran-roads-check.osm.pbf
+/android/app/src/main/assets/public/world/iran/data/roads/iran-drivable-check.osm.pbf
+/android/app/src/main/assets/public/world/iran/data/roads/iran-drivable-network.geojson
+/android/app/src/main/assets/public/world/iran/data/source/iran-latest.osm.pbf
+/android/app/src/main/assets/public/world/iran/data/source/iran-roads.osm.pbf
+/android/app/src/main/assets/public/world/iran/data/source/iran-drivable-roads.osm.pbf
+/website/world/iran/data/source/iran-latest.osm.pbf
+/website/world/iran/data/source/iran-roads.osm.pbf
+/website/world/iran/data/source/iran-drivable-roads.osm.pbf
+/website/world/iran/data/roads/iran-roads.geojson
+/website/world/iran/data/roads/iran-drivable-roads.geojson
+/website/world/iran/data/roads/iran-roads-check.osm.pbf
+/website/world/iran/data/roads/iran-drivable-check.osm.pbf
+/website/world/iran/data/roads/iran-drivable-network.geojson

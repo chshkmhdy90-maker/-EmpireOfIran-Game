@@ -1,0 +1,8 @@
+{
+  "extracts": [
+    {"output": "north-west.osm.pbf", "bbox": [44, 32.3, 53.7, 40]},
+    {"output": "north-east.osm.pbf", "bbox": [53.7, 32.3, 63.4, 40]},
+    {"output": "south-west.osm.pbf", "bbox": [44, 24, 53.7, 32.3]},
+    {"output": "south-east.osm.pbf", "bbox": [53.7, 24, 63.4, 32.3]}
+  ]
+}

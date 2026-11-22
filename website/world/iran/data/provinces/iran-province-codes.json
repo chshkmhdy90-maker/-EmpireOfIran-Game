@@ -1,0 +1,126 @@
+{
+  "آذربایجان شرقی": {
+    "geo_code": "33",
+    "name_ascii": "East Azerbaijan"
+  },
+  "آذربایجان غربی": {
+    "geo_code": "01",
+    "name_ascii": "West Azerbaijan"
+  },
+  "اردبیل": {
+    "geo_code": "32",
+    "name_ascii": "Ardabil Province"
+  },
+  "اصفهان": {
+    "geo_code": "28",
+    "name_ascii": "Isfahan"
+  },
+  "البرز": {
+    "geo_code": "44",
+    "name_ascii": "Alborz Province"
+  },
+  "ایلام": {
+    "geo_code": "10",
+    "name_ascii": "Ilam Province"
+  },
+  "بوشهر": {
+    "geo_code": "22",
+    "name_ascii": "Bushehr"
+  },
+  "تهران": {
+    "geo_code": "26",
+    "name_ascii": "Tehran"
+  },
+  "چهارمحال و بختیاری": {
+    "geo_code": "03",
+    "name_ascii": "Chaharmahal and Bakhtiari"
+  },
+  "خراسان جنوبی": {
+    "geo_code": "41",
+    "name_ascii": "South Khorasan Province"
+  },
+  "خراسان رضوی": {
+    "geo_code": "42",
+    "name_ascii": "Razavi Khorasan"
+  },
+  "خراسان شمالی": {
+    "geo_code": "43",
+    "name_ascii": "North Khorasan"
+  },
+  "خوزستان": {
+    "geo_code": "15",
+    "name_ascii": "Khuzestan"
+  },
+  "زنجان": {
+    "geo_code": "36",
+    "name_ascii": "Zanjan"
+  },
+  "سمنان": {
+    "geo_code": "25",
+    "name_ascii": "Semnan"
+  },
+  "سیستان و بلوچستان": {
+    "geo_code": "04",
+    "name_ascii": "Sistan and Baluchestan"
+  },
+  "فارس": {
+    "geo_code": "07",
+    "name_ascii": "Fars"
+  },
+  "قزوین": {
+    "geo_code": "38",
+    "name_ascii": "Qazvin Province"
+  },
+  "قم": {
+    "geo_code": "39",
+    "name_ascii": "Qom Province"
+  },
+  "کردستان": {
+    "geo_code": "16",
+    "name_ascii": "Kurdistan Province"
+  },
+  "کرمان": {
+    "geo_code": "29",
+    "name_ascii": "Kerman"
+  },
+  "کرمانشاه": {
+    "geo_code": "13",
+    "name_ascii": "Kermanshah Province"
+  },
+  "کهگیلویه و بویراحمد": {
+    "geo_code": "05",
+    "name_ascii": "Kohgiluyeh and Boyer-Ahmad"
+  },
+  "گلستان": {
+    "geo_code": "37",
+    "name_ascii": "Golestan"
+  },
+  "گیلان": {
+    "geo_code": "08",
+    "name_ascii": "Gilan Province"
+  },
+  "لرستان": {
+    "geo_code": "23",
+    "name_ascii": "Lorestan Province"
+  },
+  "مازندران": {
+    "geo_code": "35",
+    "name_ascii": "Māzandarān"
+  },
+  "مرکزی": {
+    "geo_code": "34",
+    "name_ascii": "Markazi"
+  },
+  "هرمزگان": {
+    "geo_code": "11",
+    "name_ascii": "Hormozgan"
+  },
+  "همدان": {
+    "geo_code": "09",
+    "name_ascii": "Hamadan Province"
+  },
+  "یزد": {
+    "geo_code": "40",
+    "name_ascii": "Yazd Province"
+  }
+}

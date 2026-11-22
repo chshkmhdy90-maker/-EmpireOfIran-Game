@@ -1,0 +1,8802 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kashan",
+        "name_ascii": "Kashan",
+        "feature_code": "PPL",
+        "population": 304487,
+        "admin1": "28",
+        "admin2": "449488",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.42769,
+          33.98237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sabzevar",
+        "name_ascii": "Sabzevar",
+        "feature_code": "PPL",
+        "population": 243700,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.68191,
+          36.2126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Abadan",
+        "name_ascii": "Abadan",
+        "feature_code": "PPL",
+        "population": 231476,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.3043,
+          30.3392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qā’em Shahr",
+        "name_ascii": "Qa'em Shahr",
+        "feature_code": "PPL",
+        "population": 204953,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.86762,
+          36.46671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nasimshahr",
+        "name_ascii": "Nasimshahr",
+        "feature_code": "PPL",
+        "population": 200393,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1583,
+          35.56528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sirjan",
+        "name_ascii": "Sirjan",
+        "feature_code": "PPL",
+        "population": 199704,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.6809,
+          29.45137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fardīs",
+        "name_ascii": "Fardis",
+        "feature_code": "PPL",
+        "population": 181174,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Alborz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.9967,
+          35.7555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Piranshahr",
+        "name_ascii": "Piranshahr",
+        "feature_code": "PPL",
+        "population": 168393,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.1413,
+          36.701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mahābād",
+        "name_ascii": "Mahabad",
+        "feature_code": "PPL",
+        "population": 168393,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.7222,
+          36.7631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saqqez",
+        "name_ascii": "Saqqez",
+        "feature_code": "PPL",
+        "population": 165258,
+        "admin1": "16",
+        "admin2": "",
+        "province_name": "Kurdistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.2735,
+          36.24992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrud",
+        "name_ascii": "Shahrud",
+        "feature_code": "PPL",
+        "population": 165000,
+        "admin1": "25",
+        "admin2": "",
+        "province_name": "Semnan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.97628,
+          36.41819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahr-e Ṣadrā",
+        "name_ascii": "Shahr-e Sadra",
+        "feature_code": "PPL",
+        "population": 122226,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.50215,
+          29.79972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moḩammad Shahr",
+        "name_ascii": "Mohammad Shahr",
+        "feature_code": "PPL",
+        "population": 119418,
+        "admin1": "44",
+        "admin2": "",
+        "province_name": "Alborz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.9171,
+          35.763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahre Jadide Andisheh",
+        "name_ascii": "Shahre Jadide Andisheh",
+        "feature_code": "PPL",
+        "population": 116062,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0193,
+          35.6803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahārestān",
+        "name_ascii": "Baharestan",
+        "feature_code": "PPL",
+        "population": 106433,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.77312,
+          32.48814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Pardīsān",
+        "name_ascii": "Shahrak-e Pardisan",
+        "feature_code": "PPL",
+        "population": 100000,
+        "admin1": "39",
+        "admin2": "",
+        "province_name": "Qom"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.80201,
+          34.55734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parand",
+        "name_ascii": "Parand",
+        "feature_code": "PPL",
+        "population": 97464,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.97547,
+          35.47195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dogonbadan",
+        "name_ascii": "Dogonbadan",
+        "feature_code": "PPL",
+        "population": 96728,
+        "admin1": "05",
+        "admin2": "",
+        "province_name": "Kohgiluyeh and Boyer-Ahmad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.7981,
+          30.3586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moḩammadīyeh",
+        "name_ascii": "Mohammadiyeh",
+        "feature_code": "PPL",
+        "population": 90513,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.18247,
+          36.22374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fūlād Shahr",
+        "name_ascii": "Fulad Shahr",
+        "feature_code": "PPL",
+        "population": 88426,
+        "admin1": "28",
+        "admin2": "449490",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.39673,
+          32.48664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mehestan",
+        "name_ascii": "Mehestan",
+        "feature_code": "PPL",
+        "population": 85200,
+        "admin1": "44",
+        "admin2": "",
+        "province_name": "Alborz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.74512,
+          35.98907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bāghestān",
+        "name_ascii": "Baghestan",
+        "feature_code": "PPL",
+        "population": 83934,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.13378,
+          35.64706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bāqershahr",
+        "name_ascii": "Baqershahr",
+        "feature_code": "PPL",
+        "population": 65388,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4048,
+          35.53164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Māhdāsht",
+        "name_ascii": "Mahdasht",
+        "feature_code": "PPL",
+        "population": 62910,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.8134,
+          35.7282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Meshkīn Dasht",
+        "name_ascii": "Meshkin Dasht",
+        "feature_code": "PPL",
+        "population": 62005,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.94376,
+          35.74988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ābādeh",
+        "name_ascii": "Abadeh",
+        "feature_code": "PPL",
+        "population": 59116,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.17276,
+          28.83168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ṣāleḥīeh",
+        "name_ascii": "Salehieh",
+        "feature_code": "PPL",
+        "population": 58683,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.19142,
+          35.50527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ābyek",
+        "name_ascii": "Abyek",
+        "feature_code": "PPL",
+        "population": 55128,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.55,
+          36.06667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eqbāliyeh",
+        "name_ascii": "Eqbaliyeh",
+        "feature_code": "PPL",
+        "population": 55066,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.92499,
+          36.23081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Şabbāshahr",
+        "name_ascii": "Sabbashahr",
+        "feature_code": "PPL",
+        "population": 53971,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.11392,
+          35.58026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bījār",
+        "name_ascii": "Bijar",
+        "feature_code": "PPL",
+        "population": 50014,
+        "admin1": "16",
+        "admin2": "",
+        "province_name": "Kurdistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.60506,
+          35.8668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tabas",
+        "name_ascii": "Tabas",
+        "feature_code": "PPL",
+        "population": 49993,
+        "admin1": "40",
+        "admin2": "",
+        "province_name": "South Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.92437,
+          33.59586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Īstgāh-e Rāh Āhan-e Garmsār",
+        "name_ascii": "Istgah-e Rah Ahan-e Garmsar",
+        "feature_code": "PPL",
+        "population": 49491,
+        "admin1": "25",
+        "admin2": "",
+        "province_name": "Semnan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.30942,
+          35.23455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chahārbāgh",
+        "name_ascii": "Chaharbagh",
+        "feature_code": "PPL",
+        "population": 48828,
+        "admin1": "44",
+        "admin2": "",
+        "province_name": "Alborz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.8481,
+          35.8389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aznā",
+        "name_ascii": "Azna",
+        "feature_code": "PPL",
+        "population": 47482,
+        "admin1": "23",
+        "admin2": "",
+        "province_name": "Lorestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.9307,
+          33.6095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Makū",
+        "name_ascii": "Maku",
+        "feature_code": "PPL",
+        "population": 46581,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.423,
+          27.8486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ḩasanābād",
+        "name_ascii": "Hasanabad",
+        "feature_code": "PPL",
+        "population": 43922,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.23498,
+          35.36732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kīsh",
+        "name_ascii": "Kish",
+        "feature_code": "PPL",
+        "population": 39853,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.01944,
+          26.55778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qaşr-e Qand",
+        "name_ascii": "Qasr-e Qand",
+        "feature_code": "PPL",
+        "population": 37722,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.7525,
+          26.24833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kahrīzak",
+        "name_ascii": "Kahrizak",
+        "feature_code": "PPL",
+        "population": 37527,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.36052,
+          35.51718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dorcheh Pīāz",
+        "name_ascii": "Dorcheh Piaz",
+        "feature_code": "PPL",
+        "population": 37462,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.55556,
+          32.61528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Golbahār",
+        "name_ascii": "Golbahar",
+        "feature_code": "PPL",
+        "population": 36877,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.1904,
+          36.56976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eqbālīyeh",
+        "name_ascii": "Eqbaliyeh",
+        "feature_code": "PPL",
+        "population": 36709,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5358,
+          35.3022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qīāmdasht",
+        "name_ascii": "Qiamdasht",
+        "feature_code": "PPL",
+        "population": 36446,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.6505,
+          35.5237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sheybān",
+        "name_ascii": "Sheyban",
+        "feature_code": "PPL",
+        "population": 36374,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.7946,
+          31.40794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qīdar",
+        "name_ascii": "Qidar",
+        "feature_code": "PPL",
+        "population": 34921,
+        "admin1": "36",
+        "admin2": "",
+        "province_name": "Zanjan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.59111,
+          36.11472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hādīshahr",
+        "name_ascii": "Hadishahr",
+        "feature_code": "PPL",
+        "population": 34346,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.6623,
+          38.8479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ferdowsīyeh",
+        "name_ascii": "Ferdowsiyeh",
+        "feature_code": "PPL",
+        "population": 34221,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0645,
+          35.6011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chamrān",
+        "name_ascii": "Chamran",
+        "feature_code": "PPL",
+        "population": 33505,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.16266,
+          30.70838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vaḩīdīyeh",
+        "name_ascii": "Vahidiyeh",
+        "feature_code": "PPL",
+        "population": 33249,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.47086,
+          35.71445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ṣafādasht",
+        "name_ascii": "Safadasht",
+        "feature_code": "PPL",
+        "population": 32476,
+        "admin1": "26",
+        "admin2": "9533736",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.84828,
+          35.69244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Farrokh Shahr",
+        "name_ascii": "Farrokh Shahr",
+        "feature_code": "PPL",
+        "population": 32391,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.98008,
+          32.27174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zarqān",
+        "name_ascii": "Zarqan",
+        "feature_code": "PPL",
+        "population": 32261,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.71891,
+          29.77237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Amīr Kolā",
+        "name_ascii": "Amir Kola",
+        "feature_code": "PPL",
+        "population": 30478,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.6658,
+          36.59673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pāsārgād",
+        "name_ascii": "Pasargad",
+        "feature_code": "PPL",
+        "population": 29825,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.18,
+          30.20194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sardrūd",
+        "name_ascii": "Sardrud",
+        "feature_code": "PPL",
+        "population": 29739,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.14763,
+          38.02613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karahrūd",
+        "name_ascii": "Karahrud",
+        "feature_code": "PPL",
+        "population": 29721,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.64462,
+          34.06095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qahderījān",
+        "name_ascii": "Qahderijan",
+        "feature_code": "PPL",
+        "population": 29392,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.45367,
+          32.5773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khowrzūq",
+        "name_ascii": "Khowrzuq",
+        "feature_code": "PPL",
+        "population": 29154,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.64685,
+          32.778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nasirshahr",
+        "name_ascii": "Nasirshahr",
+        "feature_code": "PPL",
+        "population": 28644,
+        "admin1": "26",
+        "admin2": "449508",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.13836,
+          35.49209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nasir Abaad",
+        "name_ascii": "Nasir Abaad",
+        "feature_code": "PPL",
+        "population": 28644,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1611,
+          35.6102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rūdehen",
+        "name_ascii": "Rudehen",
+        "feature_code": "PPL",
+        "population": 28533,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.90587,
+          35.73338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qā’emīyeh",
+        "name_ascii": "Qa'emiyeh",
+        "feature_code": "PPL",
+        "population": 26918,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5879,
+          29.85176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Ţāleqānī",
+        "name_ascii": "Shahrak-e Taleqani",
+        "feature_code": "PPL",
+        "population": 25808,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.19873,
+          30.835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kelīshād va Sūdarjān",
+        "name_ascii": "Kelishad va Sudarjan",
+        "feature_code": "PPL",
+        "population": 25635,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.52758,
+          32.55118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shāhedshahr",
+        "name_ascii": "Shahedshahr",
+        "feature_code": "PPL",
+        "population": 25544,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.085,
+          35.5729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Goldasht",
+        "name_ascii": "Goldasht",
+        "feature_code": "PPL",
+        "population": 25235,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.43926,
+          32.62837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gaz-e Borkhar",
+        "name_ascii": "Gaz-e Borkhar",
+        "feature_code": "PPL",
+        "population": 24433,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.62087,
+          32.80482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "‘Ālī Shahr",
+        "name_ascii": "'Ali Shahr",
+        "feature_code": "PPL",
+        "population": 23178,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.06571,
+          28.93125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mojtame‘-e Maskūnī-ye Nāmjū",
+        "name_ascii": "Mojtame'-e Maskuni-ye Namju",
+        "feature_code": "PPL",
+        "population": 22990,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.724,
+          35.4723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Baravāt",
+        "name_ascii": "Baravat",
+        "feature_code": "PPL",
+        "population": 22761,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.4046,
+          29.0663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Garmdarreh",
+        "name_ascii": "Garmdarreh",
+        "feature_code": "PPL",
+        "population": 22726,
+        "admin1": "44",
+        "admin2": "",
+        "province_name": "Alborz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.06865,
+          35.74803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maḩmūdābād Nemūneh",
+        "name_ascii": "Mahmudabad Nemuneh",
+        "feature_code": "PPL",
+        "population": 21982,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.9014,
+          36.28967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khosrowshahr",
+        "name_ascii": "Khosrowshahr",
+        "feature_code": "PPL",
+        "population": 21972,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0528,
+          37.9497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aghajari",
+        "name_ascii": "Aghajari",
+        "feature_code": "PPL",
+        "population": 21785,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.8315,
+          30.7006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ferūnābād",
+        "name_ascii": "Ferunabad",
+        "feature_code": "PPL",
+        "population": 21682,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.6232,
+          35.5156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e ‘Alā’īn",
+        "name_ascii": "Shahrak-e 'Ala'in",
+        "feature_code": "PPL",
+        "population": 21594,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.45559,
+          35.58231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hafshejān",
+        "name_ascii": "Hafshejan",
+        "feature_code": "PPL",
+        "population": 21352,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.79314,
+          32.22662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khomām",
+        "name_ascii": "Khomam",
+        "feature_code": "PPL",
+        "population": 20897,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.65846,
+          37.39016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Katālem va Sādāt Shahr",
+        "name_ascii": "Katalem va Sadat Shahr",
+        "feature_code": "PPL",
+        "population": 20716,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.6964,
+          36.88879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sharīfābād",
+        "name_ascii": "Sharifabad",
+        "feature_code": "PPL",
+        "population": 20347,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.14999,
+          36.21167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mahājerān",
+        "name_ascii": "Mahajeran",
+        "feature_code": "PPL",
+        "population": 20346,
+        "admin1": "34",
+        "admin2": "449696",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.43498,
+          34.05042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Najafshahr",
+        "name_ascii": "Najafshahr",
+        "feature_code": "PPL",
+        "population": 20164,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.71758,
+          29.38575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Abrīsham",
+        "name_ascii": "Abrisham",
+        "feature_code": "PPL",
+        "population": 20000,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.57325,
+          32.55613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Evaz",
+        "name_ascii": "Evaz",
+        "feature_code": "PPL",
+        "population": 19987,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.00417,
+          27.7622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fāẕelābād",
+        "name_ascii": "Fazelabad",
+        "feature_code": "PPL",
+        "population": 19461,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.74963,
+          36.89802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Māhān",
+        "name_ascii": "Mahan",
+        "feature_code": "PPL",
+        "population": 19423,
+        "admin1": "29",
+        "admin2": "449619",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.29198,
+          30.05943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bandar-e Kong",
+        "name_ascii": "Bandar-e Kong",
+        "feature_code": "PPL",
+        "population": 19213,
+        "admin1": "11",
+        "admin2": "449702",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.93694,
+          26.59775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sedeh Lanjān",
+        "name_ascii": "Sedeh Lanjan",
+        "feature_code": "PPL",
+        "population": 19101,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.31601,
+          32.37872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nakhl-e Taqī",
+        "name_ascii": "Nakhl-e Taqi",
+        "feature_code": "PPL",
+        "population": 18837,
+        "admin1": "22",
+        "admin2": "9519975",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.58653,
+          27.49752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Choghādak",
+        "name_ascii": "Choghadak",
+        "feature_code": "PPL",
+        "population": 18702,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0364,
+          28.986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Varnāmkhvāst",
+        "name_ascii": "Varnamkhvast",
+        "feature_code": "PPL",
+        "population": 18700,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3787,
+          32.3564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lavāsān",
+        "name_ascii": "Lavasan",
+        "feature_code": "PPL",
+        "population": 18146,
+        "admin1": "26",
+        "admin2": "449511",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.64444,
+          35.82159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jālq",
+        "name_ascii": "Jalq",
+        "feature_code": "PPL",
+        "population": 18098,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.71023,
+          27.60287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bīdestān",
+        "name_ascii": "Bidestan",
+        "feature_code": "PPL",
+        "population": 18060,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.12362,
+          36.23097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dastgerd",
+        "name_ascii": "Dastgerd",
+        "feature_code": "PPL",
+        "population": 17775,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.66361,
+          32.80208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "‘Eyn-e Do",
+        "name_ascii": "'Eyn-e Do",
+        "feature_code": "PPL",
+        "population": 17653,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.60063,
+          31.3456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ovrīn",
+        "name_ascii": "Ovrin",
+        "feature_code": "PPL",
+        "population": 17577,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1282,
+          35.5477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pādegān-e Manjīl",
+        "name_ascii": "Padegan-e Manjil",
+        "feature_code": "PPL",
+        "population": 17396,
+        "admin1": "08",
+        "admin2": "449655",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.4161,
+          36.7415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khabarābād",
+        "name_ascii": "Khabarabad",
+        "feature_code": "PPL",
+        "population": 17267,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.14813,
+          35.54263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sīmīn Shahr",
+        "name_ascii": "Simin Shahr",
+        "feature_code": "PPL",
+        "population": 17205,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.23004,
+          37.01422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sa‘īdābād",
+        "name_ascii": "Sa'idabad",
+        "feature_code": "PPL",
+        "population": 16212,
+        "admin1": "26",
+        "admin2": "449512",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1858,
+          35.6677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zīr Āb",
+        "name_ascii": "Zir Ab",
+        "feature_code": "PPL",
+        "population": 16191,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.97348,
+          36.1797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Mohandesī-ye Zerā‘ī",
+        "name_ascii": "Shahrak-e Mohandesi-ye Zera'i",
+        "feature_code": "PPL",
+        "population": 16104,
+        "admin1": "44",
+        "admin2": "",
+        "province_name": "Alborz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.956,
+          35.772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pīshīn",
+        "name_ascii": "Pishin",
+        "feature_code": "PPL",
+        "population": 16011,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.75403,
+          26.07937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manjīl",
+        "name_ascii": "Manjil",
+        "feature_code": "PPL",
+        "population": 15630,
+        "admin1": "08",
+        "admin2": "449655",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.40082,
+          36.74445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chamgordān",
+        "name_ascii": "Chamgordan",
+        "feature_code": "PPL",
+        "population": 15574,
+        "admin1": "28",
+        "admin2": "449490",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.33943,
+          32.39333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Morteẕá Gerd",
+        "name_ascii": "Morteza Gerd",
+        "feature_code": "PPL",
+        "population": 15506,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3496,
+          35.6025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shāl",
+        "name_ascii": "Shal",
+        "feature_code": "PPL",
+        "population": 15290,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.76906,
+          35.89814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gorjī-ye Soflá",
+        "name_ascii": "Gorji-ye Sofla",
+        "feature_code": "PPL",
+        "population": 15163,
+        "admin1": "42",
+        "admin2": "449538",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.66004,
+          36.35636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lālejīn",
+        "name_ascii": "Lalejin",
+        "feature_code": "PPL",
+        "population": 14916,
+        "admin1": "09",
+        "admin2": "",
+        "province_name": "Hamadan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4758,
+          34.9746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bād Rūd",
+        "name_ascii": "Bad Rud",
+        "feature_code": "PPL",
+        "population": 14723,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.0085,
+          33.6908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Imanshahr",
+        "name_ascii": "Imanshahr",
+        "feature_code": "PPL",
+        "population": 14633,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.47704,
+          32.47352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Alavijeh",
+        "name_ascii": "Alavijeh",
+        "feature_code": "PPL",
+        "population": 14550,
+        "admin1": "28",
+        "admin2": "449493",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.08331,
+          33.0548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dargahān",
+        "name_ascii": "Dargahan",
+        "feature_code": "PPL",
+        "population": 14525,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.06278,
+          26.96316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jūnqān",
+        "name_ascii": "Junqan",
+        "feature_code": "PPL",
+        "population": 14433,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.6875,
+          32.15145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aḥmad Ābād Mostūfī",
+        "name_ascii": "Ahmad Abad Mostufi",
+        "feature_code": "PPL",
+        "population": 14077,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.21273,
+          35.63957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kīāshahr",
+        "name_ascii": "Kiashahr",
+        "feature_code": "PPL",
+        "population": 14022,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.94692,
+          37.42047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hīdaj",
+        "name_ascii": "Hidaj",
+        "feature_code": "PPL",
+        "population": 13840,
+        "admin1": "36",
+        "admin2": "449562",
+        "province_name": "Zanjan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.13261,
+          36.2563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dabīrān",
+        "name_ascii": "Dabiran",
+        "feature_code": "PPL",
+        "population": 13809,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.18797,
+          28.40612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rostamābād",
+        "name_ascii": "Rostamabad",
+        "feature_code": "PPL",
+        "population": 13746,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.49748,
+          36.90222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Golsār",
+        "name_ascii": "Golsar",
+        "feature_code": "PPL",
+        "population": 13745,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.77532,
+          35.90967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Charmahīn",
+        "name_ascii": "Charmahin",
+        "feature_code": "PPL",
+        "population": 13732,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.19474,
+          32.33892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ḩoseynābād-e Qorqī",
+        "name_ascii": "Hoseynabad-e Qorqi",
+        "feature_code": "PPL",
+        "population": 13644,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.67709,
+          36.39961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pīr Bakrān",
+        "name_ascii": "Pir Bakran",
+        "feature_code": "PPL",
+        "population": 13469,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.55969,
+          32.46786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Farādonbeh",
+        "name_ascii": "Faradonbeh",
+        "feature_code": "PPL",
+        "population": 13317,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2121,
+          32.0084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kūshk",
+        "name_ascii": "Kushk",
+        "feature_code": "PPL",
+        "population": 13248,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.49955,
+          32.64219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khāvar Shahr",
+        "name_ascii": "Khavar Shahr",
+        "feature_code": "PPL",
+        "population": 13203,
+        "admin1": "26",
+        "admin2": "449509",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.55892,
+          35.55597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Noşratābād",
+        "name_ascii": "Nosratabad",
+        "feature_code": "PPL",
+        "population": 13090,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.10051,
+          36.16271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lowshān",
+        "name_ascii": "Lowshan",
+        "feature_code": "PPL",
+        "population": 13032,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.51282,
+          36.62981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Şā’īn Qal‘eh",
+        "name_ascii": "Sa'in Qal'eh",
+        "feature_code": "PPL",
+        "population": 12989,
+        "admin1": "36",
+        "admin2": "449562",
+        "province_name": "Zanjan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.07453,
+          36.30371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kīān",
+        "name_ascii": "Kian",
+        "feature_code": "PPL",
+        "population": 12948,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.89202,
+          32.28418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Komb-e Morādābād",
+        "name_ascii": "Komb-e Moradabad",
+        "feature_code": "PPL",
+        "population": 12906,
+        "admin1": "04",
+        "admin2": "1482480",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.69812,
+          25.284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bāsmenj",
+        "name_ascii": "Basmenj",
+        "feature_code": "PPL",
+        "population": 12692,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.4748,
+          37.9958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sangar",
+        "name_ascii": "Sangar",
+        "feature_code": "PPL",
+        "population": 12583,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.69378,
+          37.17938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Şoghād",
+        "name_ascii": "Soghad",
+        "feature_code": "PPL",
+        "population": 12582,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.51802,
+          31.19295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kalā Chāy",
+        "name_ascii": "Kala Chay",
+        "feature_code": "PPL",
+        "population": 12379,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.39642,
+          37.07961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Asfarvarīn",
+        "name_ascii": "Asfarvarin",
+        "feature_code": "PPL",
+        "population": 12371,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.74908,
+          35.93451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sūreshjān",
+        "name_ascii": "Sureshjan",
+        "feature_code": "PPL",
+        "population": 12308,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.67707,
+          32.3164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Koshksarāy",
+        "name_ascii": "Koshksaray",
+        "feature_code": "PPL",
+        "population": 12250,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.56708,
+          38.45838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Senjān",
+        "name_ascii": "Senjan",
+        "feature_code": "PPL",
+        "population": 12249,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.62144,
+          34.05285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bampūr",
+        "name_ascii": "Bampur",
+        "feature_code": "PPL",
+        "population": 12217,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.45594,
+          27.19439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kākī",
+        "name_ascii": "Kaki",
+        "feature_code": "PPL",
+        "population": 12119,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.52361,
+          28.33861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bāgh-e Ma‘rūf",
+        "name_ascii": "Bagh-e Ma'ruf",
+        "feature_code": "PPL",
+        "population": 12068,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1069,
+          38.0427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qorqī-ye Soflá",
+        "name_ascii": "Qorqi-ye Sofla",
+        "feature_code": "PPL",
+        "population": 11952,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.67332,
+          36.39276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dehrūd",
+        "name_ascii": "Dehrud",
+        "feature_code": "PPL",
+        "population": 11869,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.65657,
+          36.35028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nūshābād",
+        "name_ascii": "Nushabad",
+        "feature_code": "PPL",
+        "population": 11838,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4368,
+          34.0797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sharāfat",
+        "name_ascii": "Sharafat",
+        "feature_code": "PPL",
+        "population": 11757,
+        "admin1": "15",
+        "admin2": "449558",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.7684,
+          32.0877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rostam Kolā",
+        "name_ascii": "Rostam Kola",
+        "feature_code": "PPL",
+        "population": 11686,
+        "admin1": "35",
+        "admin2": "449677",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.42859,
+          36.67784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qanavāt",
+        "name_ascii": "Qanavat",
+        "feature_code": "PPL",
+        "population": 11667,
+        "admin1": "39",
+        "admin2": "449599",
+        "province_name": "Qom"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.02563,
+          34.61331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ālārd",
+        "name_ascii": "Alard",
+        "feature_code": "PPL",
+        "population": 11616,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.05959,
+          35.51296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khorramābād",
+        "name_ascii": "Khorramabad",
+        "feature_code": "PPL",
+        "population": 11542,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.87224,
+          36.78265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kashaf",
+        "name_ascii": "Kashaf",
+        "feature_code": "PPL",
+        "population": 11459,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.57793,
+          36.36973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahr-e Emām",
+        "name_ascii": "Shahr-e Emam",
+        "feature_code": "PPL",
+        "population": 11393,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.42596,
+          32.22767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shīrūd",
+        "name_ascii": "Shirud",
+        "feature_code": "PPL",
+        "population": 11377,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.80322,
+          36.85035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahārān Shahr",
+        "name_ascii": "Baharan Shahr",
+        "feature_code": "PPL",
+        "population": 11284,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.54243,
+          32.51216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lavandevīl",
+        "name_ascii": "Lavandevil",
+        "feature_code": "PPL",
+        "population": 11235,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.87244,
+          38.30954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vaḩdattīyeh",
+        "name_ascii": "Vahdattiyeh",
+        "feature_code": "PPL",
+        "population": 11222,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2306,
+          29.48431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hamadānak",
+        "name_ascii": "Hamadanak",
+        "feature_code": "PPL",
+        "population": 11216,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1398,
+          35.5429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bābā Ḩeydar",
+        "name_ascii": "Baba Heydar",
+        "feature_code": "PPL",
+        "population": 11202,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.46805,
+          32.32932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chamestān",
+        "name_ascii": "Chamestan",
+        "feature_code": "PPL",
+        "population": 11194,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.11835,
+          36.47822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Arvand Kenār",
+        "name_ascii": "Arvand Kenar",
+        "feature_code": "PPL",
+        "population": 11173,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.51777,
+          29.97775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khalīl Shahr",
+        "name_ascii": "Khalil Shahr",
+        "feature_code": "PPL",
+        "population": 11032,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.64203,
+          36.7022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khān Bebīn",
+        "name_ascii": "Khan Bebin",
+        "feature_code": "PPL",
+        "population": 10878,
+        "admin1": "37",
+        "admin2": "449642",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.98772,
+          37.01225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shamsābād",
+        "name_ascii": "Shamsabad",
+        "feature_code": "PPL",
+        "population": 10858,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.42913,
+          32.29844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gol Tappeh Kabīr",
+        "name_ascii": "Gol Tappeh Kabir",
+        "feature_code": "PPL",
+        "population": 10850,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.565,
+          35.48722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maryānaj",
+        "name_ascii": "Maryanaj",
+        "feature_code": "PPL",
+        "population": 10848,
+        "admin1": "09",
+        "admin2": "449715",
+        "province_name": "Hamadan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4593,
+          34.831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Asālem",
+        "name_ascii": "Asalem",
+        "feature_code": "PPL",
+        "population": 10720,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.95333,
+          37.73312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qoroq",
+        "name_ascii": "Qoroq",
+        "feature_code": "PPL",
+        "population": 10704,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.05488,
+          36.59053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lasht-e Neshā",
+        "name_ascii": "Lasht-e Nesha",
+        "feature_code": "PPL",
+        "population": 10539,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.86108,
+          37.36124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khalīlābād",
+        "name_ascii": "Khalilabad",
+        "feature_code": "PPL",
+        "population": 10504,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.41486,
+          36.80905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kahrīz Sang",
+        "name_ascii": "Kahriz Sang",
+        "feature_code": "PPL",
+        "population": 10442,
+        "admin1": "28",
+        "admin2": "449493",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.48164,
+          32.62716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hachīrūd",
+        "name_ascii": "Hachirud",
+        "feature_code": "PPL",
+        "population": 10398,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.34433,
+          36.68483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yāmchī",
+        "name_ascii": "Yamchi",
+        "feature_code": "PPL",
+        "population": 10392,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.6377,
+          38.5234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Araţeh",
+        "name_ascii": "Arateh",
+        "feature_code": "PPL",
+        "population": 10327,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.95056,
+          36.49093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chāh Akramī",
+        "name_ascii": "Chah Akrami",
+        "feature_code": "PPL",
+        "population": 10311,
+        "admin1": "40",
+        "admin2": "",
+        "province_name": "Yazd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.40287,
+          31.86449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mohammadān",
+        "name_ascii": "Mohammadan",
+        "feature_code": "PPL",
+        "population": 10302,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.55988,
+          27.20015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rāyen",
+        "name_ascii": "Rayen",
+        "feature_code": "PPL",
+        "population": 10286,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.4386,
+          29.5977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shāpūr Jān",
+        "name_ascii": "Shapur Jan",
+        "feature_code": "PPL",
+        "population": 10280,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.46682,
+          29.53231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bāgh-e Bahādorān",
+        "name_ascii": "Bagh-e Bahadoran",
+        "feature_code": "PPL",
+        "population": 10279,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1883,
+          32.3773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zibashahr",
+        "name_ascii": "Zibashahr",
+        "feature_code": "PPL",
+        "population": 10200,
+        "admin1": "28",
+        "admin2": "449491",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.56779,
+          32.38244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mīānrūd",
+        "name_ascii": "Mianrud",
+        "feature_code": "PPL",
+        "population": 10110,
+        "admin1": "15",
+        "admin2": "449553",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4403,
+          32.15373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mashhad Rīzeh",
+        "name_ascii": "Mashhad Rizeh",
+        "feature_code": "PPL",
+        "population": 10105,
+        "admin1": "42",
+        "admin2": "1482420",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.505,
+          34.7922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dārīūn",
+        "name_ascii": "Dariun",
+        "feature_code": "PPL",
+        "population": 10037,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.92917,
+          29.56363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kūcheşfahān",
+        "name_ascii": "Kuchesfahan",
+        "feature_code": "PPL",
+        "population": 10026,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.77169,
+          37.27818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eslāmābād",
+        "name_ascii": "Eslamabad",
+        "feature_code": "PPL",
+        "population": 9999,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.51884,
+          35.56047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bandar-e Shīrīnū",
+        "name_ascii": "Bandar-e Shirinu",
+        "feature_code": "PPL",
+        "population": 9976,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.47564,
+          27.6256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Şūfīān",
+        "name_ascii": "Sufian",
+        "feature_code": "PPL",
+        "population": 9963,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9806,
+          38.2775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Şafīābād",
+        "name_ascii": "Safiabad",
+        "feature_code": "PPL",
+        "population": 9879,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.41865,
+          32.26299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bavanat",
+        "name_ascii": "Bavanat",
+        "feature_code": "PPL",
+        "population": 9776,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.59348,
+          30.48725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qahjāvarestān",
+        "name_ascii": "Qahjavarestan",
+        "feature_code": "PPL",
+        "population": 9712,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.83882,
+          32.70247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gorgāb",
+        "name_ascii": "Gorgab",
+        "feature_code": "PPL",
+        "population": 9690,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.59732,
+          32.86591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Salmānshahr",
+        "name_ascii": "Salmanshahr",
+        "feature_code": "PPL",
+        "population": 9656,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1957,
+          36.70338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khasht",
+        "name_ascii": "Khasht",
+        "feature_code": "PPL",
+        "population": 9599,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.4352,
+          27.2346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ḩabībābād",
+        "name_ascii": "Habibabad",
+        "feature_code": "PPL",
+        "population": 9491,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.77633,
+          32.83057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Ja‘farīyeh",
+        "name_ascii": "Shahrak-e Ja'fariyeh",
+        "feature_code": "PPL",
+        "population": 9452,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.997,
+          35.663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dānesfahān",
+        "name_ascii": "Danesfahan",
+        "feature_code": "PPL",
+        "population": 9434,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.74315,
+          35.81151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ja‘farīyeh",
+        "name_ascii": "Ja'fariyeh",
+        "feature_code": "PPL",
+        "population": 9387,
+        "admin1": "39",
+        "admin2": "",
+        "province_name": "Qom"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.5169,
+          34.7747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marvast",
+        "name_ascii": "Marvast",
+        "feature_code": "PPL",
+        "population": 9379,
+        "admin1": "40",
+        "admin2": "",
+        "province_name": "Yazd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.21167,
+          30.47833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Majlesī",
+        "name_ascii": "Majlesi",
+        "feature_code": "PPL",
+        "population": 9363,
+        "admin1": "28",
+        "admin2": "449491",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5,
+          32.19891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mīlājerd",
+        "name_ascii": "Milajerd",
+        "feature_code": "PPL",
+        "population": 9288,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.20798,
+          34.62206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Badalābād",
+        "name_ascii": "Badalabad",
+        "feature_code": "PPL",
+        "population": 9256,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.9251,
+          38.5734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jūraqān",
+        "name_ascii": "Juraqan",
+        "feature_code": "PPL",
+        "population": 9234,
+        "admin1": "09",
+        "admin2": "",
+        "province_name": "Hamadan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.55444,
+          34.8849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Golbāf",
+        "name_ascii": "Golbaf",
+        "feature_code": "PPL",
+        "population": 9205,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.7305,
+          29.885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fīrūraq",
+        "name_ascii": "Firuraq",
+        "feature_code": "PPL",
+        "population": 9190,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.8359,
+          38.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ḩorr",
+        "name_ascii": "Horr",
+        "feature_code": "PPL",
+        "population": 9177,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.39109,
+          32.1449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eshkanān",
+        "name_ascii": "Eshkanan",
+        "feature_code": "PPL",
+        "population": 9115,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.6082,
+          27.2293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zeydābād",
+        "name_ascii": "Zeydabad",
+        "feature_code": "PPL",
+        "population": 9112,
+        "admin1": "29",
+        "admin2": "66575",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.53697,
+          29.59995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lapū’ī",
+        "name_ascii": "Lapu'i",
+        "feature_code": "PPL",
+        "population": 8985,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.65291,
+          29.80046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahr-e Pīr",
+        "name_ascii": "Shahr-e Pir",
+        "feature_code": "PPL",
+        "population": 8927,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.33473,
+          28.31043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bīdkhūn",
+        "name_ascii": "Bidkhun",
+        "feature_code": "PPL",
+        "population": 8886,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.66722,
+          27.47885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sharīfābād",
+        "name_ascii": "Sharifabad",
+        "feature_code": "PPL",
+        "population": 8870,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.78456,
+          35.42698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kolāksar",
+        "name_ascii": "Kolaksar",
+        "feature_code": "PPL",
+        "population": 8843,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.34397,
+          36.49625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kārzīn",
+        "name_ascii": "Karzin",
+        "feature_code": "PPL",
+        "population": 8841,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.10752,
+          28.40871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chamkhāleh",
+        "name_ascii": "Chamkhaleh",
+        "feature_code": "PPL",
+        "population": 8840,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.25129,
+          37.23188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Julfa",
+        "name_ascii": "Julfa",
+        "feature_code": "PPL",
+        "population": 8810,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.63329,
+          38.93788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fīrūzābād",
+        "name_ascii": "Firuzabad",
+        "feature_code": "PPL",
+        "population": 8756,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4844,
+          35.5453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Solţānābād",
+        "name_ascii": "Soltanabad",
+        "feature_code": "PPL",
+        "population": 8734,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.54362,
+          29.52922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pardanjān",
+        "name_ascii": "Pardanjan",
+        "feature_code": "PPL",
+        "population": 8699,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.599,
+          32.25283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hīv",
+        "name_ascii": "Hiv",
+        "feature_code": "PPL",
+        "population": 8697,
+        "admin1": "44",
+        "admin2": "",
+        "province_name": "Alborz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.64704,
+          36.0315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tāzeh Shahr",
+        "name_ascii": "Tazeh Shahr",
+        "feature_code": "PPL",
+        "population": 8629,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6921,
+          38.1757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Seyyedān",
+        "name_ascii": "Seyyedan",
+        "feature_code": "PPL",
+        "population": 8574,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.00581,
+          30.00399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karkaj",
+        "name_ascii": "Karkaj",
+        "feature_code": "PPL",
+        "population": 8496,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.4316,
+          38.0364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shendābād",
+        "name_ascii": "Shendabad",
+        "feature_code": "PPL",
+        "population": 8489,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.62973,
+          38.14373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bostān",
+        "name_ascii": "Bostan",
+        "feature_code": "PPL",
+        "population": 8476,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.99118,
+          31.71945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nūshīn",
+        "name_ascii": "Nushin",
+        "feature_code": "PPL",
+        "population": 8380,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.0513,
+          37.7349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Golmakān",
+        "name_ascii": "Golmakan",
+        "feature_code": "PPL",
+        "population": 8373,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.15871,
+          36.48128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ānā Khātūn",
+        "name_ascii": "Ana Khatun",
+        "feature_code": "PPL",
+        "population": 8288,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.2565,
+          38.1533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dīzaj Dīz",
+        "name_ascii": "Dizaj Diz",
+        "feature_code": "PPL",
+        "population": 8282,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.02447,
+          38.4619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dehaq",
+        "name_ascii": "Dehaq",
+        "feature_code": "PPL",
+        "population": 8272,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.95855,
+          33.10391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ẕīā’ābād",
+        "name_ascii": "Zia'abad",
+        "feature_code": "PPL",
+        "population": 8262,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.44638,
+          35.99325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gadamābād",
+        "name_ascii": "Gadamabad",
+        "feature_code": "PPL",
+        "population": 8250,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.14633,
+          37.25913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sa‘dābād",
+        "name_ascii": "Sa'dabad",
+        "feature_code": "PPL",
+        "population": 8248,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1148,
+          29.3845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chāboksar",
+        "name_ascii": "Chaboksar",
+        "feature_code": "PPL",
+        "population": 8224,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.5701,
+          36.97372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Haftvān",
+        "name_ascii": "Haftvan",
+        "feature_code": "PPL",
+        "population": 8203,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.7564,
+          38.1675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Āq Qāyeh",
+        "name_ascii": "Aq Qayeh",
+        "feature_code": "PPL",
+        "population": 8148,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.15889,
+          37.27472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chāh-e Jamāl",
+        "name_ascii": "Chah-e Jamal",
+        "feature_code": "PPL",
+        "population": 8144,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.69415,
+          27.23986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chūbīn Dar",
+        "name_ascii": "Chubin Dar",
+        "feature_code": "PPL",
+        "population": 8083,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.94955,
+          36.22842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kīā Kolā",
+        "name_ascii": "Kia Kola",
+        "feature_code": "PPL",
+        "population": 8040,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.31444,
+          36.68615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pareh Sar",
+        "name_ascii": "Pareh Sar",
+        "feature_code": "PPL",
+        "population": 8016,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.07127,
+          37.60041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Āsāvleh",
+        "name_ascii": "Asavleh",
+        "feature_code": "PPL",
+        "population": 8009,
+        "admin1": "16",
+        "admin2": "",
+        "province_name": "Kurdistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.04331,
+          35.29468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pārīz",
+        "name_ascii": "Pariz",
+        "feature_code": "PPL",
+        "population": 8005,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.74964,
+          29.87214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zāzerān",
+        "name_ascii": "Zazeran",
+        "feature_code": "PPL",
+        "population": 7962,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.49825,
+          32.60368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qeshlāq-e Jītū",
+        "name_ascii": "Qeshlaq-e Jitu",
+        "feature_code": "PPL",
+        "population": 7909,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.60674,
+          35.4476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chū’ebdeh-ye Yek",
+        "name_ascii": "Chu'ebdeh-ye Yek",
+        "feature_code": "PPL",
+        "population": 7906,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.5538,
+          30.2035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahnemīr",
+        "name_ascii": "Bahnemir",
+        "feature_code": "PPL",
+        "population": 7906,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.76171,
+          36.66822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shabānkāreh",
+        "name_ascii": "Shabankareh",
+        "feature_code": "PPL",
+        "population": 7900,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.99524,
+          29.47235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kalleh Bast",
+        "name_ascii": "Kalleh Bast",
+        "feature_code": "PPL",
+        "population": 7889,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.62922,
+          36.64067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zargān-e Karāneh",
+        "name_ascii": "Zargan-e Karaneh",
+        "feature_code": "PPL",
+        "population": 7744,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.76018,
+          31.36588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rūyān",
+        "name_ascii": "Ruyan",
+        "feature_code": "PPL",
+        "population": 7731,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.96305,
+          36.56892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ma‘mūlān",
+        "name_ascii": "Ma'mulan",
+        "feature_code": "PPL",
+        "population": 7656,
+        "admin1": "23",
+        "admin2": "",
+        "province_name": "Lorestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9596,
+          33.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Elhāyī",
+        "name_ascii": "Elhayi",
+        "feature_code": "PPL",
+        "population": 7651,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.59518,
+          31.65373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Goldasteh",
+        "name_ascii": "Shahrak-e Goldasteh",
+        "feature_code": "PPL",
+        "population": 7602,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2707,
+          35.6044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sarkhonkalāteh",
+        "name_ascii": "Sarkhonkalateh",
+        "feature_code": "PPL",
+        "population": 7589,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.56875,
+          36.89149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahman",
+        "name_ascii": "Bahman",
+        "feature_code": "PPL",
+        "population": 7568,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.48373,
+          31.19334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahbāz",
+        "name_ascii": "Shahbaz",
+        "feature_code": "PPL",
+        "population": 7536,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.53193,
+          33.87938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Deh Qā’ed",
+        "name_ascii": "Deh Qa'ed",
+        "feature_code": "PPL",
+        "population": 7509,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.19416,
+          29.29843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nīmvar",
+        "name_ascii": "Nimvar",
+        "feature_code": "PPL",
+        "population": 7507,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.5728,
+          33.8871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kolvānaq",
+        "name_ascii": "Kolvanaq",
+        "feature_code": "PPL",
+        "population": 7465,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.9894,
+          38.1002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Naşrābād",
+        "name_ascii": "Nasrabad",
+        "feature_code": "PPL",
+        "population": 7460,
+        "admin1": "42",
+        "admin2": "1482421",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.31619,
+          35.41798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Torkamān",
+        "name_ascii": "Torkaman",
+        "feature_code": "PPL",
+        "population": 7443,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.3896,
+          37.5853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Īzad Shahr",
+        "name_ascii": "Izad Shahr",
+        "feature_code": "PPL",
+        "population": 7439,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.12708,
+          36.59894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lūlamān",
+        "name_ascii": "Lulaman",
+        "feature_code": "PPL",
+        "population": 7426,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.81628,
+          37.25564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jelīn",
+        "name_ascii": "Jelin",
+        "feature_code": "PPL",
+        "population": 7417,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.53792,
+          36.85425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ābādeh Ţashk",
+        "name_ascii": "Abadeh Tashk",
+        "feature_code": "PPL",
+        "population": 7379,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.7275,
+          29.81083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gatāb",
+        "name_ascii": "Gatab",
+        "feature_code": "PPL",
+        "population": 7374,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.65867,
+          36.43277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khūr",
+        "name_ascii": "Khur",
+        "feature_code": "PPL",
+        "population": 7338,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.34392,
+          27.6461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mohājerān",
+        "name_ascii": "Mohajeran",
+        "feature_code": "PPL",
+        "population": 7331,
+        "admin1": "09",
+        "admin2": "",
+        "province_name": "Hamadan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.61632,
+          35.07624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ṣāleḥ Shahr",
+        "name_ascii": "Saleh Shahr",
+        "feature_code": "PPL",
+        "population": 7309,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.67237,
+          32.21278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Laţīfī",
+        "name_ascii": "Latifi",
+        "feature_code": "PPL",
+        "population": 7300,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3872,
+          27.6901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Beyram",
+        "name_ascii": "Beyram",
+        "feature_code": "PPL",
+        "population": 7300,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.51413,
+          27.43203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gūyom",
+        "name_ascii": "Guyom",
+        "feature_code": "PPL",
+        "population": 7297,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.39455,
+          29.82299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khoshk Bījār",
+        "name_ascii": "Khoshk Bijar",
+        "feature_code": "PPL",
+        "population": 7245,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.75842,
+          37.37389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khūrīn",
+        "name_ascii": "Khurin",
+        "feature_code": "PPL",
+        "population": 7223,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.6392,
+          35.403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sa‘īdābād",
+        "name_ascii": "Sa'idabad",
+        "feature_code": "PPL",
+        "population": 7200,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.7014,
+          35.7338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lashkarābād",
+        "name_ascii": "Lashkarabad",
+        "feature_code": "PPL",
+        "population": 7198,
+        "admin1": "44",
+        "admin2": "",
+        "province_name": "Alborz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.7462,
+          35.85534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bī Kāh",
+        "name_ascii": "Bi Kah",
+        "feature_code": "PPL",
+        "population": 7190,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.17818,
+          27.35463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Āstāneh",
+        "name_ascii": "Astaneh",
+        "feature_code": "PPL",
+        "population": 7166,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.35229,
+          33.88346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manz̧arīyeh",
+        "name_ascii": "Manzariyeh",
+        "feature_code": "PPL",
+        "population": 7164,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.87178,
+          31.94509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Shāţarreh",
+        "name_ascii": "Shahrak-e Shatarreh",
+        "feature_code": "PPL",
+        "population": 7150,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2872,
+          35.5879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bardestān",
+        "name_ascii": "Bardestan",
+        "feature_code": "PPL",
+        "population": 7112,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.96076,
+          27.87327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bāb Anār",
+        "name_ascii": "Bab Anar",
+        "feature_code": "PPL",
+        "population": 7061,
+        "admin1": "07",
+        "admin2": "449578",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.21667,
+          28.9752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karkevand",
+        "name_ascii": "Karkevand",
+        "feature_code": "PPL",
+        "population": 7058,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.44584,
+          32.34244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sojās",
+        "name_ascii": "Sojas",
+        "feature_code": "PPL",
+        "population": 7037,
+        "admin1": "36",
+        "admin2": "",
+        "province_name": "Zanjan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.54899,
+          36.23914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Anbār Ālūm",
+        "name_ascii": "Anbar Alum",
+        "feature_code": "PPL",
+        "population": 7003,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.61968,
+          37.1331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jowzdān",
+        "name_ascii": "Jowzdan",
+        "feature_code": "PPL",
+        "population": 6998,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.37297,
+          32.55605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fasham",
+        "name_ascii": "Fasham",
+        "feature_code": "PPL",
+        "population": 6945,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5266,
+          35.9306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Alvār-e Pā’īn",
+        "name_ascii": "Alvar-e Pa'in",
+        "feature_code": "PPL",
+        "population": 6916,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1465,
+          38.1446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sardasht",
+        "name_ascii": "Sardasht",
+        "feature_code": "PPL",
+        "population": 6912,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.219,
+          30.3277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jenāḩ",
+        "name_ascii": "Jenah",
+        "feature_code": "PPL",
+        "population": 6910,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.28398,
+          27.02016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parandak",
+        "name_ascii": "Parandak",
+        "feature_code": "PPL",
+        "population": 6886,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.68209,
+          35.36183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aşgharābād",
+        "name_ascii": "Asgharabad",
+        "feature_code": "PPL",
+        "population": 6876,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.48042,
+          32.65236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maḩmūdābād",
+        "name_ascii": "Mahmudabad",
+        "feature_code": "PPL",
+        "population": 6866,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.5145,
+          36.7197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Boneh-ye ‘Alvān",
+        "name_ascii": "Boneh-ye 'Alvan",
+        "feature_code": "PPL",
+        "population": 6860,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.45877,
+          32.11171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zehkalūt",
+        "name_ascii": "Zehkalut",
+        "feature_code": "PPL",
+        "population": 6835,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.5876,
+          27.79245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ābdān",
+        "name_ascii": "Abdan",
+        "feature_code": "PPL",
+        "population": 6827,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.76815,
+          28.0799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Akhand",
+        "name_ascii": "Akhand",
+        "feature_code": "PPL",
+        "population": 6775,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.75,
+          27.4361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marjaghal",
+        "name_ascii": "Marjaghal",
+        "feature_code": "PPL",
+        "population": 6735,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.37267,
+          37.27975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chāleshtar",
+        "name_ascii": "Chaleshtar",
+        "feature_code": "PPL",
+        "population": 6720,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.78663,
+          32.37869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Delbarān",
+        "name_ascii": "Delbaran",
+        "feature_code": "PPL",
+        "population": 6713,
+        "admin1": "16",
+        "admin2": "",
+        "province_name": "Kurdistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9859,
+          35.2461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qoroq",
+        "name_ascii": "Qoroq",
+        "feature_code": "PPL",
+        "population": 6701,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.71254,
+          36.88998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sorkhrūd-e Gharbī",
+        "name_ascii": "Sorkhrud-e Gharbi",
+        "feature_code": "PPL",
+        "population": 6699,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.45182,
+          36.67881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Now Kandeh",
+        "name_ascii": "Now Kandeh",
+        "feature_code": "PPL",
+        "population": 6650,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.90899,
+          36.73743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khoramdasht",
+        "name_ascii": "Khoramdasht",
+        "feature_code": "PPL",
+        "population": 6554,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.51525,
+          35.92653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Deh Pahn",
+        "name_ascii": "Deh Pahn",
+        "feature_code": "PPL",
+        "population": 6548,
+        "admin1": "13",
+        "admin2": "",
+        "province_name": "Kermanshah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.13817,
+          34.34563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sefīdār",
+        "name_ascii": "Sefidar",
+        "feature_code": "PPL",
+        "population": 6529,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.11069,
+          35.4724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khān Laq",
+        "name_ascii": "Khan Laq",
+        "feature_code": "PPL",
+        "population": 6518,
+        "admin1": "43",
+        "admin2": "",
+        "province_name": "North Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.93913,
+          37.42703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ābī Beyglū",
+        "name_ascii": "Abi Beyglu",
+        "feature_code": "PPL",
+        "population": 6515,
+        "admin1": "32",
+        "admin2": "",
+        "province_name": "Ardabil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.55092,
+          38.28126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Pābedānā",
+        "name_ascii": "Shahrak-e Pabedana",
+        "feature_code": "PPL",
+        "population": 6503,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.39806,
+          31.13444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kondor",
+        "name_ascii": "Kondor",
+        "feature_code": "PPL",
+        "population": 6460,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.15159,
+          35.21191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kahrīz",
+        "name_ascii": "Kahriz",
+        "feature_code": "PPL",
+        "population": 6457,
+        "admin1": "13",
+        "admin2": "",
+        "province_name": "Kermanshah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.05544,
+          34.38347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kūmeleh",
+        "name_ascii": "Kumeleh",
+        "feature_code": "PPL",
+        "population": 6457,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.17357,
+          37.15495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dālakī",
+        "name_ascii": "Dalaki",
+        "feature_code": "PPL",
+        "population": 6436,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2931,
+          29.4294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Naşrābād",
+        "name_ascii": "Nasrabad",
+        "feature_code": "PPL",
+        "population": 6425,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.0632,
+          32.2795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Salmān Fārsī",
+        "name_ascii": "Shahrak-e Salman Farsi",
+        "feature_code": "PPL",
+        "population": 6418,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.28083,
+          32.20208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dāvūdābād",
+        "name_ascii": "Davudabad",
+        "feature_code": "PPL",
+        "population": 6399,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.56111,
+          35.39861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Leylān",
+        "name_ascii": "Leylan",
+        "feature_code": "PPL",
+        "population": 6356,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.2065,
+          37.01099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aşlān Dūz",
+        "name_ascii": "Aslan Duz",
+        "feature_code": "PPL",
+        "population": 6348,
+        "admin1": "32",
+        "admin2": "",
+        "province_name": "Ardabil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4056,
+          39.4439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ţīs",
+        "name_ascii": "Tis",
+        "feature_code": "PPL",
+        "population": 6348,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.6209,
+          25.3569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jūjīl",
+        "name_ascii": "Jujil",
+        "feature_code": "PPL",
+        "population": 6327,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.48512,
+          32.56571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gahrū",
+        "name_ascii": "Gahru",
+        "feature_code": "PPL",
+        "population": 6263,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.88537,
+          32.00319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bandar-e Rīg",
+        "name_ascii": "Bandar-e Rig",
+        "feature_code": "PPL",
+        "population": 6252,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.62698,
+          29.4879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Īj",
+        "name_ascii": "Ij",
+        "feature_code": "PPL",
+        "population": 6246,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.2459,
+          29.0214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khūmeh Zār",
+        "name_ascii": "Khumeh Zar",
+        "feature_code": "PPL",
+        "population": 6220,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.57786,
+          30.00909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gūjān",
+        "name_ascii": "Gujan",
+        "feature_code": "PPL",
+        "population": 6179,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.54189,
+          32.24563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qeshlāq-e Pā’īn",
+        "name_ascii": "Qeshlaq-e Pa'in",
+        "feature_code": "PPL",
+        "population": 6177,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5787,
+          35.3968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tafīhān",
+        "name_ascii": "Tafihan",
+        "feature_code": "PPL",
+        "population": 6170,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.66385,
+          29.42072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bālā Deh",
+        "name_ascii": "Bala Deh",
+        "feature_code": "PPL",
+        "population": 6162,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.5799,
+          27.4023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kāl Zarkesh",
+        "name_ascii": "Kal Zarkesh",
+        "feature_code": "PPL",
+        "population": 6134,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.50411,
+          36.40032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gorjī Maḩalleh",
+        "name_ascii": "Gorji Mahalleh",
+        "feature_code": "PPL",
+        "population": 6129,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.4448,
+          36.6781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sīs",
+        "name_ascii": "Sis",
+        "feature_code": "PPL",
+        "population": 6106,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8126,
+          38.1998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bakhshāyesh",
+        "name_ascii": "Bakhshayesh",
+        "feature_code": "PPL",
+        "population": 6102,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.946,
+          38.1325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Madanī",
+        "name_ascii": "Shahrak-e Madani",
+        "feature_code": "PPL",
+        "population": 6089,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2593,
+          30.54736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zāviyeh",
+        "name_ascii": "Zaviyeh",
+        "feature_code": "PPL",
+        "population": 6027,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.56764,
+          35.38133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gūged",
+        "name_ascii": "Guged",
+        "feature_code": "PPL",
+        "population": 6012,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.35249,
+          33.47558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kujuvar",
+        "name_ascii": "Kujuvar",
+        "feature_code": "PPL",
+        "population": 6001,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.13809,
+          38.05993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahārestān",
+        "name_ascii": "Baharestan",
+        "feature_code": "PPL",
+        "population": 5989,
+        "admin1": "22",
+        "admin2": "",
+        "province_name": "Bushehr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.35359,
+          27.83163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ordaklū",
+        "name_ascii": "Ordaklu",
+        "feature_code": "PPL",
+        "population": 5985,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8077,
+          38.4254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vālāshāhr",
+        "name_ascii": "Valashahr",
+        "feature_code": "PPL",
+        "population": 5972,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.94253,
+          29.28685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pol-e Sharqī",
+        "name_ascii": "Pol-e Sharqi",
+        "feature_code": "PPL",
+        "population": 5943,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.7394,
+          27.009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zāgh Marz",
+        "name_ascii": "Zagh Marz",
+        "feature_code": "PPL",
+        "population": 5932,
+        "admin1": "35",
+        "admin2": "449677",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.30256,
+          36.80457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shāhpūrābād",
+        "name_ascii": "Shahpurabad",
+        "feature_code": "PPL",
+        "population": 5915,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.74323,
+          32.84343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Miyanshahr",
+        "name_ascii": "Miyanshahr",
+        "feature_code": "PPL",
+        "population": 5912,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.85763,
+          28.7175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Īzad Khvāst",
+        "name_ascii": "Izad Khvast",
+        "feature_code": "PPL",
+        "population": 5910,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.12799,
+          31.51966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Golzār",
+        "name_ascii": "Golzar",
+        "feature_code": "PPL",
+        "population": 5897,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.7106,
+          35.4516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hormoz",
+        "name_ascii": "Hormoz",
+        "feature_code": "PPL",
+        "population": 5891,
+        "admin1": "11",
+        "admin2": "449701",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4529,
+          27.095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fīrūzeh",
+        "name_ascii": "Firuzeh",
+        "feature_code": "PPL",
+        "population": 5884,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.79079,
+          37.59791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ţūlā",
+        "name_ascii": "Tula",
+        "feature_code": "PPL",
+        "population": 5874,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2112,
+          26.9789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fārūq",
+        "name_ascii": "Faruq",
+        "feature_code": "PPL",
+        "population": 5860,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.04509,
+          29.96352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chatrūd",
+        "name_ascii": "Chatrud",
+        "feature_code": "PPL",
+        "population": 5860,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.91038,
+          30.60388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sāq",
+        "name_ascii": "Saq",
+        "feature_code": "PPL",
+        "population": 5851,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.89814,
+          35.09746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nashtārūd",
+        "name_ascii": "Nashtarud",
+        "feature_code": "PPL",
+        "population": 5837,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.02362,
+          36.7509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chavār",
+        "name_ascii": "Chavar",
+        "feature_code": "PPL",
+        "population": 5831,
+        "admin1": "10",
+        "admin2": "",
+        "province_name": "Ilam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.2979,
+          33.6953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Halor",
+        "name_ascii": "Halor",
+        "feature_code": "PPL",
+        "population": 5828,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0834,
+          26.9669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bent",
+        "name_ascii": "Bent",
+        "feature_code": "PPL",
+        "population": 5822,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.51825,
+          26.29317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Meymanatābād",
+        "name_ascii": "Meymanatabad",
+        "feature_code": "PPL",
+        "population": 5821,
+        "admin1": "26",
+        "admin2": "9533739",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.162,
+          35.499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Akbarābād",
+        "name_ascii": "Akbarabad",
+        "feature_code": "PPL",
+        "population": 5817,
+        "admin1": "07",
+        "admin2": "9520867",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.78081,
+          29.24609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sefidshahr",
+        "name_ascii": "Sefidshahr",
+        "feature_code": "PPL",
+        "population": 5804,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3518,
+          34.1265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Emām Shahr",
+        "name_ascii": "Emam Shahr",
+        "feature_code": "PPL",
+        "population": 5803,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.15325,
+          28.44684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dīshmūk",
+        "name_ascii": "Dishmuk",
+        "feature_code": "PPL",
+        "population": 5791,
+        "admin1": "05",
+        "admin2": "",
+        "province_name": "Kohgiluyeh and Boyer-Ahmad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.4011,
+          31.29844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mo‘ezzābād-e Jāberī",
+        "name_ascii": "Mo'ezzabad-e Jaberi",
+        "feature_code": "PPL",
+        "population": 5785,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3682,
+          29.4822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zarkesh",
+        "name_ascii": "Zarkesh",
+        "feature_code": "PPL",
+        "population": 5780,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.50386,
+          36.40799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pīshkamar",
+        "name_ascii": "Pishkamar",
+        "feature_code": "PPL",
+        "population": 5777,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.59313,
+          37.52982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Emāmzādeh ‘Abdollāh",
+        "name_ascii": "Emamzadeh 'Abdollah",
+        "feature_code": "PPL",
+        "population": 5768,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.30892,
+          36.4061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rūnīz",
+        "name_ascii": "Runiz",
+        "feature_code": "PPL",
+        "population": 5760,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.7687,
+          29.192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "‘Anbarān",
+        "name_ascii": "'Anbaran",
+        "feature_code": "PPL",
+        "population": 5757,
+        "admin1": "32",
+        "admin2": "",
+        "province_name": "Ardabil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.43194,
+          38.4875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khūsh Rūdpey",
+        "name_ascii": "Khush Rudpey",
+        "feature_code": "PPL",
+        "population": 5742,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.5654,
+          36.36953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dowzeyn",
+        "name_ascii": "Dowzeyn",
+        "feature_code": "PPL",
+        "population": 5737,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.57906,
+          37.12614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bāzār Jom‘eh-ye Shānderman",
+        "name_ascii": "Bazar Jom'eh-ye Shanderman",
+        "feature_code": "PPL",
+        "population": 5729,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.11934,
+          37.40524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hashatjīn",
+        "name_ascii": "Hashatjin",
+        "feature_code": "PPL",
+        "population": 5725,
+        "admin1": "32",
+        "admin2": "",
+        "province_name": "Ardabil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.32155,
+          37.36885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gāvmīshābād",
+        "name_ascii": "Gavmishabad",
+        "feature_code": "PPL",
+        "population": 5722,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.84784,
+          32.01435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Qamşar",
+        "name_ascii": "Shahrak-e Qamsar",
+        "feature_code": "PPL",
+        "population": 5717,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4024,
+          35.5085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rūḩābād",
+        "name_ascii": "Ruhabad",
+        "feature_code": "PPL",
+        "population": 5708,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.52093,
+          30.80638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kūrūnī",
+        "name_ascii": "Kuruni",
+        "feature_code": "PPL",
+        "population": 5689,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.50487,
+          29.53297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karūnī",
+        "name_ascii": "Karuni",
+        "feature_code": "PPL",
+        "population": 5689,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.5012,
+          29.5362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Torkālakī",
+        "name_ascii": "Torkalaki",
+        "feature_code": "PPL",
+        "population": 5688,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.84688,
+          32.24367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kolāhī",
+        "name_ascii": "Kolahi",
+        "feature_code": "PPL",
+        "population": 5686,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.8727,
+          27.0607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Negūr",
+        "name_ascii": "Negur",
+        "feature_code": "PPL",
+        "population": 5670,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.13834,
+          25.38882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zarrīn Rūd",
+        "name_ascii": "Zarrin Rud",
+        "feature_code": "PPL",
+        "population": 5664,
+        "admin1": "36",
+        "admin2": "449564",
+        "province_name": "Zanjan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.47848,
+          35.75925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Morghān",
+        "name_ascii": "Morghan",
+        "feature_code": "PPL",
+        "population": 5660,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.65014,
+          29.56236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dībāj",
+        "name_ascii": "Dibaj",
+        "feature_code": "PPL",
+        "population": 5647,
+        "admin1": "25",
+        "admin2": "",
+        "province_name": "Semnan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.2237,
+          36.42695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "‘Abdolābād",
+        "name_ascii": "'Abdolabad",
+        "feature_code": "PPL",
+        "population": 5618,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.79614,
+          35.06807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Korand",
+        "name_ascii": "Korand",
+        "feature_code": "PPL",
+        "population": 5616,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.51709,
+          37.9592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moḩammadī",
+        "name_ascii": "Mohammadi",
+        "feature_code": "PPL",
+        "population": 5606,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.3796,
+          27.3167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Narjeh",
+        "name_ascii": "Narjeh",
+        "feature_code": "PPL",
+        "population": 5604,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.62519,
+          35.99121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sūd Jān",
+        "name_ascii": "Sud Jan",
+        "feature_code": "PPL",
+        "population": 5581,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.39903,
+          32.52186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chūbar",
+        "name_ascii": "Chubar",
+        "feature_code": "PPL",
+        "population": 5554,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.893,
+          38.1803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sarāvān",
+        "name_ascii": "Saravan",
+        "feature_code": "PPL",
+        "population": 5542,
+        "admin1": "08",
+        "admin2": "449653",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.65647,
+          37.06099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shādbād-e Mashāyekh",
+        "name_ascii": "Shadbad-e Mashayekh",
+        "feature_code": "PPL",
+        "population": 5524,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.3585,
+          37.9891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jāydasht",
+        "name_ascii": "Jaydasht",
+        "feature_code": "PPL",
+        "population": 5524,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.63404,
+          28.80496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oshtorīnān",
+        "name_ascii": "Oshtorinan",
+        "feature_code": "PPL",
+        "population": 5520,
+        "admin1": "23",
+        "admin2": "",
+        "province_name": "Lorestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.64307,
+          34.01674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kūhpāyeh",
+        "name_ascii": "Kuhpayeh",
+        "feature_code": "PPL",
+        "population": 5518,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.43892,
+          32.71511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Abū Ḩomeyz̧eh",
+        "name_ascii": "Abu Homeyzeh",
+        "feature_code": "PPL",
+        "population": 5506,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.2202,
+          31.52902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bīdokht",
+        "name_ascii": "Bidokht",
+        "feature_code": "PPL",
+        "population": 5501,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.75722,
+          34.3471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sīn",
+        "name_ascii": "Sin",
+        "feature_code": "PPL",
+        "population": 5495,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.65636,
+          32.85339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saggez Ābād",
+        "name_ascii": "Saggez Abad",
+        "feature_code": "PPL",
+        "population": 5492,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.93691,
+          35.77326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dāvūdābād",
+        "name_ascii": "Davudabad",
+        "feature_code": "PPL",
+        "population": 5491,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.8556,
+          34.29394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dehdez",
+        "name_ascii": "Dehdez",
+        "feature_code": "PPL",
+        "population": 5490,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.28827,
+          31.7096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khātūnābād",
+        "name_ascii": "Khatunabad",
+        "feature_code": "PPL",
+        "population": 5471,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.421,
+          30.008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sefīd Dasht",
+        "name_ascii": "Sefid Dasht",
+        "feature_code": "PPL",
+        "population": 5471,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.18226,
+          32.13244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Razkān",
+        "name_ascii": "Razkan",
+        "feature_code": "PPL",
+        "population": 5460,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.1005,
+          35.6259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sara'eyn",
+        "name_ascii": "Sara'eyn",
+        "feature_code": "PPL",
+        "population": 5459,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "Ardabil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.07068,
+          38.15022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qarah Chopoq",
+        "name_ascii": "Qarah Chopoq",
+        "feature_code": "PPL",
+        "population": 5456,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0208,
+          37.31549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cham Golak",
+        "name_ascii": "Cham Golak",
+        "feature_code": "PPL",
+        "population": 5446,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.44249,
+          32.44485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manşūrīyeh",
+        "name_ascii": "Mansuriyeh",
+        "feature_code": "PPL",
+        "population": 5441,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.3045,
+          30.62942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mūsáābād",
+        "name_ascii": "Musaabad",
+        "feature_code": "PPL",
+        "population": 5437,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.75196,
+          31.9339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chamāz Kotī",
+        "name_ascii": "Chamaz Koti",
+        "feature_code": "PPL",
+        "population": 5436,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.87113,
+          36.48819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lāhījān",
+        "name_ascii": "Lahijan",
+        "feature_code": "PPL",
+        "population": 5430,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0863,
+          37.9849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ajab Shir Military Garrison",
+        "name_ascii": "Ajab Shir Military Garrison",
+        "feature_code": "PPL",
+        "population": 5423,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.92604,
+          37.49129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aznāv",
+        "name_ascii": "Aznav",
+        "feature_code": "PPL",
+        "population": 5411,
+        "admin1": "09",
+        "admin2": "",
+        "province_name": "Hamadan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.8576,
+          34.29986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Farrokhābād",
+        "name_ascii": "Farrokhabad",
+        "feature_code": "PPL",
+        "population": 5407,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.91303,
+          35.71513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fīshvar",
+        "name_ascii": "Fishvar",
+        "feature_code": "PPL",
+        "population": 5395,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.68469,
+          27.79832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahrak-e Emām Ḩasan",
+        "name_ascii": "Shahrak-e Emam Hasan",
+        "feature_code": "PPL",
+        "population": 5394,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.34567,
+          35.48846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gharqābād",
+        "name_ascii": "Gharqabad",
+        "feature_code": "PPL",
+        "population": 5375,
+        "admin1": "34",
+        "admin2": "",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.83181,
+          35.10862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pīr Bāzār",
+        "name_ascii": "Pir Bazar",
+        "feature_code": "PPL",
+        "population": 5373,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.54807,
+          37.3435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shotor Khār",
+        "name_ascii": "Shotor Khar",
+        "feature_code": "PPL",
+        "population": 5360,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.11396,
+          35.4613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jannat Makān",
+        "name_ascii": "Jannat Makan",
+        "feature_code": "PPL",
+        "population": 5360,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.81514,
+          32.1847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mashkat",
+        "name_ascii": "Mashkat",
+        "feature_code": "PPL",
+        "population": 5357,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2651,
+          34.1769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qal‘eh Now Khāleseh",
+        "name_ascii": "Qal'eh Now Khaleseh",
+        "feature_code": "PPL",
+        "population": 5352,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5154,
+          35.5125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zarnaq",
+        "name_ascii": "Zarnaq",
+        "feature_code": "PPL",
+        "population": 5343,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.0828,
+          38.0911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Seyyedābād",
+        "name_ascii": "Seyyedabad",
+        "feature_code": "PPL",
+        "population": 5312,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.95588,
+          36.74818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yūsefābād",
+        "name_ascii": "Yusefabad",
+        "feature_code": "PPL",
+        "population": 5308,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.052,
+          35.5813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moḩammadābād-e A‘lā",
+        "name_ascii": "Mohammadabad-e A'la",
+        "feature_code": "PPL",
+        "population": 5306,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.55405,
+          35.43128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lārīm",
+        "name_ascii": "Larim",
+        "feature_code": "PPL",
+        "population": 5300,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.93811,
+          36.7187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eslāmābād",
+        "name_ascii": "Eslamabad",
+        "feature_code": "PPL",
+        "population": 5298,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.51573,
+          32.30304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kargān",
+        "name_ascii": "Kargan",
+        "feature_code": "PPL",
+        "population": 5282,
+        "admin1": "11",
+        "admin2": "449707",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.9493,
+          26.92316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mehrābād",
+        "name_ascii": "Mehrabad",
+        "feature_code": "PPL",
+        "population": 5278,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.9134,
+          35.7054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dārāb Kolā",
+        "name_ascii": "Darab Kola",
+        "feature_code": "PPL",
+        "population": 5262,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.25214,
+          36.56148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ālūnī",
+        "name_ascii": "Aluni",
+        "feature_code": "PPL",
+        "population": 5248,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0605,
+          31.55303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khoshkrūd",
+        "name_ascii": "Khoshkrud",
+        "feature_code": "PPL",
+        "population": 5246,
+        "admin1": "34",
+        "admin2": "449694",
+        "province_name": "Markazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.3341,
+          35.3986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sardārān",
+        "name_ascii": "Sardaran",
+        "feature_code": "PPL",
+        "population": 5240,
+        "admin1": "15",
+        "admin2": "449558",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.7906,
+          32.02095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Noşratābād",
+        "name_ascii": "Nosratabad",
+        "feature_code": "PPL",
+        "population": 5238,
+        "admin1": "04",
+        "admin2": "1482486",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.98055,
+          29.85895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Amīrābād",
+        "name_ascii": "Amirabad",
+        "feature_code": "PPL",
+        "population": 5221,
+        "admin1": "26",
+        "admin2": "9533736",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.79536,
+          35.68183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shahdād",
+        "name_ascii": "Shahdad",
+        "feature_code": "PPL",
+        "population": 5217,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.7067,
+          30.41739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Deh-e Moḩsen",
+        "name_ascii": "Deh-e Mohsen",
+        "feature_code": "PPL",
+        "population": 5216,
+        "admin1": "23",
+        "admin2": "",
+        "province_name": "Lorestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.3298,
+          33.4299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moghānjūq",
+        "name_ascii": "Moghanjuq",
+        "feature_code": "PPL",
+        "population": 5209,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.7681,
+          38.2335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qūlonjī",
+        "name_ascii": "Qulonji",
+        "feature_code": "PPL",
+        "population": 5192,
+        "admin1": "01",
+        "admin2": "",
+        "province_name": "West Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.9911,
+          37.934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bazmān",
+        "name_ascii": "Bazman",
+        "feature_code": "PPL",
+        "population": 5192,
+        "admin1": "04",
+        "admin2": "",
+        "province_name": "Sistan and Baluchestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.18059,
+          27.85637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moḩammadābād",
+        "name_ascii": "Mohammadabad",
+        "feature_code": "PPL",
+        "population": 5192,
+        "admin1": "37",
+        "admin2": "449646",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.43163,
+          36.89612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jām Khāneh",
+        "name_ascii": "Jam Khaneh",
+        "feature_code": "PPL",
+        "population": 5173,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.25636,
+          36.58932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dastnā’",
+        "name_ascii": "Dastna'",
+        "feature_code": "PPL",
+        "population": 5143,
+        "admin1": "03",
+        "admin2": "",
+        "province_name": "Chaharmahal and Bakhtiari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.77051,
+          32.05834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Āyask",
+        "name_ascii": "Ayask",
+        "feature_code": "PPL",
+        "population": 5143,
+        "admin1": "41",
+        "admin2": "",
+        "province_name": "South Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.38236,
+          33.88744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Khājeh Nafas",
+        "name_ascii": "Khajeh Nafas",
+        "feature_code": "PPL",
+        "population": 5129,
+        "admin1": "37",
+        "admin2": "",
+        "province_name": "Golestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.09522,
+          36.99437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "‘Abbāsābād-e Sardār",
+        "name_ascii": "'Abbasabad-e Sardar",
+        "feature_code": "PPL",
+        "population": 5125,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.07866,
+          28.68295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Līqvān",
+        "name_ascii": "Liqvan",
+        "feature_code": "PPL",
+        "population": 5122,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.43,
+          37.8345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Daghāgheleh",
+        "name_ascii": "Daghagheleh",
+        "feature_code": "PPL",
+        "population": 5116,
+        "admin1": "15",
+        "admin2": "449547",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.68882,
+          31.3889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Raẕīābād-e Bālā",
+        "name_ascii": "Raziabad-e Bala",
+        "feature_code": "PPL",
+        "population": 5111,
+        "admin1": "26",
+        "admin2": "449512",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0715,
+          35.6843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qeshlāq-e Malārd",
+        "name_ascii": "Qeshlaq-e Malard",
+        "feature_code": "PPL",
+        "population": 5110,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.9777,
+          35.6425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shalmān",
+        "name_ascii": "Shalman",
+        "feature_code": "PPL",
+        "population": 5102,
+        "admin1": "08",
+        "admin2": "",
+        "province_name": "Gilan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.21464,
+          37.1551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Komeshcheh",
+        "name_ascii": "Komeshcheh",
+        "feature_code": "PPL",
+        "population": 5100,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.8098,
+          32.9054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ard",
+        "name_ascii": "Ard",
+        "feature_code": "PPL",
+        "population": 5094,
+        "admin1": "07",
+        "admin2": "9520869",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.62702,
+          27.7278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Reẕvān",
+        "name_ascii": "Rezvan",
+        "feature_code": "PPL",
+        "population": 5066,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0755,
+          27.5738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sagzī",
+        "name_ascii": "Sagzi",
+        "feature_code": "PPL",
+        "population": 5063,
+        "admin1": "28",
+        "admin2": "",
+        "province_name": "Isfahan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.1243,
+          32.6907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Raḩmatābād",
+        "name_ascii": "Rahmatabad",
+        "feature_code": "PPL",
+        "population": 5055,
+        "admin1": "29",
+        "admin2": "",
+        "province_name": "Kerman"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.06018,
+          28.64462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ardāq",
+        "name_ascii": "Ardaq",
+        "feature_code": "PPL",
+        "population": 5043,
+        "admin1": "38",
+        "admin2": "",
+        "province_name": "Qazvin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.82412,
+          36.05273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kīānābād",
+        "name_ascii": "Kianabad",
+        "feature_code": "PPL",
+        "population": 5039,
+        "admin1": "07",
+        "admin2": "",
+        "province_name": "Fars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.46473,
+          29.54473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parandak",
+        "name_ascii": "Parandak",
+        "feature_code": "PPL",
+        "population": 5038,
+        "admin1": "26",
+        "admin2": "449508",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0532,
+          35.512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tāzehābād",
+        "name_ascii": "Tazehabad",
+        "feature_code": "PPL",
+        "population": 5029,
+        "admin1": "35",
+        "admin2": "",
+        "province_name": "Mazandaran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.48486,
+          36.63159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sūleqān",
+        "name_ascii": "Suleqan",
+        "feature_code": "PPL",
+        "population": 5013,
+        "admin1": "26",
+        "admin2": "",
+        "province_name": "Tehran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.26476,
+          35.82209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ām Ālṭamīr",
+        "name_ascii": "Am Altamir",
+        "feature_code": "PPL",
+        "population": 5004,
+        "admin1": "15",
+        "admin2": "",
+        "province_name": "Khuzestan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.55545,
+          31.25026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bīland",
+        "name_ascii": "Biland",
+        "feature_code": "PPL",
+        "population": 5004,
+        "admin1": "42",
+        "admin2": "",
+        "province_name": "Razavi Khorasan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.70066,
+          34.3918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karīān",
+        "name_ascii": "Karian",
+        "feature_code": "PPL",
+        "population": 5000,
+        "admin1": "11",
+        "admin2": "",
+        "province_name": "Hormozgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.21745,
+          26.95803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marāgheh",
+        "name_ascii": "Maragheh",
+        "feature_code": "PPLA2",
+        "population": 262604,
+        "admin1": "33",
+        "admin2": "",
+        "province_name": "East Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.23909,
+          37.39206
+        ]
+      }
+    }
+  ]
+}

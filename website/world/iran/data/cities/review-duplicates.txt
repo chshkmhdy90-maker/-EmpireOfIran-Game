@@ -1,0 +1,44 @@
+baharestan
+  Isfahan | 106433 | [51.77312, 32.48814]
+  Bushehr | 5989 | [52.35359, 27.83163]
+
+davudabad
+  Tehran | 6399 | [51.56111, 35.39861]
+  Markazi | 5491 | [49.8556, 34.29394]
+
+eqbaliyeh
+  Qazvin Province | 55066 | [49.92499, 36.23081]
+  Tehran | 36709 | [51.5358, 35.3022]
+
+eslamabad
+  Tehran | 9999 | [51.51884, 35.56047]
+  Khuzestan | 5298 | [48.51573, 32.30304]
+
+kahrizak
+  Tehran | 37527 | [51.84418, 35.3465]
+  Tehran | 37527 | [51.36052, 35.51718]
+
+nasrabad
+  Razavi Khorasan | 7460 | [60.31619, 35.41798]
+  Isfahan | 6425 | [52.0632, 32.2795]
+
+nosratabad
+  Qazvin Province | 13090 | [50.10051, 36.16271]
+  Sistan and Baluchestan | 5238 | [59.98055, 29.85895]
+
+parandak
+  Markazi | 6886 | [50.68209, 35.36183]
+  Tehran | 5038 | [51.0532, 35.512]
+
+qoroq
+  Mazandaran | 10704 | [53.05488, 36.59053]
+  Golestan | 6701 | [54.71254, 36.88998]
+
+sa'idabad
+  Tehran | 16212 | [51.1858, 35.6677]
+  Tehran | 7200 | [51.7014, 35.7338]
+
+sharifabad
+  Qazvin Province | 20347 | [50.14999, 36.21167]
+  Tehran | 8870 | [51.78456, 35.42698]
+

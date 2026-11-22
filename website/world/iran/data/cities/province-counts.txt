@@ -1,0 +1,31 @@
+Alborz Province: 7
+Ardabil Province: 4
+Bushehr: 17
+Chaharmahal and Bakhtiari: 15
+East Azerbaijan: 27
+Fars: 44
+Gilan Province: 25
+Golestan: 15
+Hamadan Province: 5
+Hormozgan: 13
+Ilam Province: 1
+Isfahan: 46
+Kerman: 16
+Kermanshah Province: 2
+Khuzestan: 33
+Kohgiluyeh and Boyer-Ahmad: 2
+Kurdistan Province: 4
+Lorestan Province: 4
+Markazi: 13
+Mazandaran: 31
+North Khorasan: 1
+Qazvin Province: 15
+Qom Province: 3
+Razavi Khorasan: 20
+Semnan: 3
+Sistan and Baluchestan: 13
+South Khorasan Province: 1
+Tehran: 65
+West Azerbaijan: 11
+Yazd Province: 3
+Zanjan: 5
