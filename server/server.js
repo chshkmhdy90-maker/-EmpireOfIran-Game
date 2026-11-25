@@ -51,7 +51,7 @@ wss.on("connection", ws => {
         const username = String(msg.username || "");
         const password = String(msg.password || "");
 
-        if (!/^[a-zA-Z0-9_]{3,20}$/.test(username) || password.length < 12) {
+        if (!/^[a-zA-Z0-9_]{3,20}$/.test(username) || password.length < 7) {
           return send(ws, { type: "error", message: "نام یا رمز معتبر نیست" });
         }
         if (findUser(username)) {

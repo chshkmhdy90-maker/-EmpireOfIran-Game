@@ -23,9 +23,10 @@ canvas {
 <body>
 <script type="module">
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
-import { addIranCityCenters } from "./scripts/map/city-centers.js";
+import { addIranCityCenters } from "./scripts/map/city-centers.js?v=2";
 import { addIranLand } from "./scripts/map/iran-land.js";
 import { addProvinceBorders } from "./scripts/map/province-borders.js";
+import { addIranRoads } from "./scripts/map/roads.js";
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x101820);
@@ -37,7 +38,7 @@ const camera = new THREE.PerspectiveCamera(
   10000
 );
 
-camera.position.set(0, 1950, 2250);
+camera.position.set(0, 28, 30);
 camera.lookAt(0, 0, 0);
 
 const renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -45,9 +46,10 @@ renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
 document.body.appendChild(renderer.domElement);
 
-addIranCityCenters(scene).catch(console.error);
-addProvinceBorders(scene).catch(console.error);
 addIranLand(scene).catch(console.error);
+addProvinceBorders(scene).catch(console.error);
+addIranRoads(scene).catch(console.error);
+addIranCityCenters(scene).catch(console.error);
 window.addEventListener("resize", () => {
   camera.aspect = window.innerWidth / window.innerHeight;
   camera.updateProjectionMatrix();

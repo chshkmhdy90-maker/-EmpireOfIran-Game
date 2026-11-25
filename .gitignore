@@ -46,3 +46,6 @@ reports/
 /website/world/iran/data/roads/iran-roads-check.osm.pbf
 /website/world/iran/data/roads/iran-drivable-check.osm.pbf
 /website/world/iran/data/roads/iran-drivable-network.geojson
+
+# Temporary road check files (keep local)
+website/world/iran/data/roads/*check*

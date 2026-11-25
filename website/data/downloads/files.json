@@ -1,0 +1,17 @@
+{
+  "game": {
+    "name": "امپراتوری ایران",
+    "version": "0.1.0",
+    "status": "در حال توسعه",
+    "file": null
+  },
+  "launcher": {
+    "name": "لانچر رسمی",
+    "version": "0.1.0",
+    "status": "در حال آماده‌سازی",
+    "file": null
+  },
+  "music": [],
+  "maps": [],
+  "updates": []
+}

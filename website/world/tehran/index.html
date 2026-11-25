@@ -77,6 +77,7 @@ import { addIranCityCenters } from "../iran/scripts/map/city-centers.js";
 import { addOfficialCities } from "../iran/scripts/map/official-cities.js";
 import { addCityWorld } from "../iran/scripts/map/city-world.js";
 import { addIranRoads } from "../iran/scripts/map/roads.js";
+import { RemotePlayers } from "./scripts/multiplayer/remote-players.js";
 
 const scene=new THREE.Scene();
 const testCar = createTestCar(THREE, scene);
@@ -654,6 +655,8 @@ player.position.set(0, 0, 15);
 scene.add(player);
 
 const characterLoader = new GLTFLoader();
+const remotePlayers = new RemotePlayers(scene, characterLoader);
+window.empireRemotePlayers = remotePlayers;
 let playerMixer = null;
 const playerActions = {};
 let currentPlayerAction = null;
@@ -811,6 +814,7 @@ if (isDriving) {
   player.position.z += (joyY*Math.cos(cameraYaw) - joyX*Math.sin(cameraYaw))*speed;
 }
 const movementAmount = Math.hypot(joyX, joyY);
+if (movementAmount > 0.12 && window.empireMP && window.empireMP.authenticated && Date.now() - (window.empireLastMoveAt || 0) >= 100) { window.empireMP.move(player.position.x, player.position.y, player.position.z); window.empireLastMoveAt = Date.now(); }
 if (movementAmount < 0.12) {
   playPlayerAnimation("Idle");
 } else if (movementAmount > 0.75) {

@@ -1,0 +1,6 @@
+[
+  {
+    "name": "بررسی کامل پروژه امپراتوری ایران",
+    "command": ["python", "empire-build.py"]
+  }
+]

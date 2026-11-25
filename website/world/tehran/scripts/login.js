@@ -1,6 +1,7 @@
 import { EmpireMultiplayer } from "./multiplayer.js";
 
 const mp = new EmpireMultiplayer();
+window.empireMP = mp;
 
 const box = document.createElement("div");
 box.innerHTML = `
@@ -22,6 +23,19 @@ const username = document.getElementById("emp-user");
 const password = document.getElementById("emp-pass");
 
 mp.onMessage = data => {
+  const remote = window.empireRemotePlayers;
+  if (remote) {
+    if (data.type === "loginSuccess") {
+      for (const p of data.players || []) remote.add(p);
+    } else if (data.type === "playerJoined" && data.player) {
+      remote.add(data.player);
+    } else if (data.type === "playerMoved" && data.player) {
+      if (!remote.players.has(data.player.id)) remote.add(data.player);
+      else remote.update(data.player);
+    } else if (data.type === "playerLeft") {
+      remote.remove(data.id);
+    }
+  }
   if (data.type === "registered") {
     status.textContent = data.message || "ثبت‌نام موفق بود؛ وارد شو.";
   } else if (data.type === "error") {

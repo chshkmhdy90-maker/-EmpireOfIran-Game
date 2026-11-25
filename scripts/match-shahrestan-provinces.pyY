@@ -1,0 +1,19 @@
+import json
+from pathlib import Path
+
+base = Path("website/world/iran/data/provinces")
+
+counties_file = base / "iran-shahrestan-adm2-test.geojson"
+provinces_file = base / "iran-provinces-geoboundaries.geojson"
+
+with counties_file.open(encoding="utf-8") as f:
+    counties = json.load(f)
+
+with provinces_file.open(encoding="utf-8") as f:
+    provinces = json.load(f)
+
+print("تعداد شهرستان‌ها:", len(counties["features"]))
+print("تعداد استان‌ها:", len(provinces["features"]))
+print("فایل‌ها با موفقیت بارگذاری شدند.")
+0
+

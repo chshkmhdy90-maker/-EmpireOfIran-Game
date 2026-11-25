@@ -29,7 +29,7 @@ export async function addIranCityCenters(scene) {
 
   const material = new THREE.PointsMaterial({
     color: 0xffc107,
-    size: 1.8,
+    size: 0.10,
     sizeAttenuation: true
   });
 

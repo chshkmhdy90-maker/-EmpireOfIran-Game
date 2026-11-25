@@ -10,15 +10,76 @@ body{margin:0;background:#101522;color:white;font-family:Tahoma,Arial}
 header{background:#18243a;padding:22px;text-align:center;border-bottom:2px solid #d6a63c}
 h1{color:#e8bd55;margin:0}
 nav{display:flex;justify-content:center;gap:18px;padding:15px;flex-wrap:wrap}
+nav a{transition:0.3s;border-radius:8px} nav a:hover{background:#d5a63c;color:#151515}
 nav a{color:white;text-decoration:none}
 .hero{text-align:center;padding:65px 15px;background:linear-gradient(140deg,#263957,#101522)}
 .hero h2{font-size:30px;color:#f1c65e}
 .hero p{line-height:2;color:#ddd}
-.btn{display:inline-block;background:#d5a63d;color:#151515;padding:13px 25px;border-radius:8px;text-decoration:none;font-weight:bold}
+.btn{transition:0.3s;box-shadow:0 5px 18px #d5a63d44;display:inline-block;background:#d5a63d;color:#151515;padding:13px 25px;border-radius:8px;text-decoration:none;font-weight:bold}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 24px #d5a63d77}
 section{padding:28px 18px;text-align:center}
 .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.item{background:#1d2a40;padding:22px;border-radius:12px}
+.item{background:linear-gradient(145deg,#1d2a40,#111827);padding:22px;border-radius:12px;border:1px solid #d5a63c55;transition:0.3s}
+.item:hover{transform:translateY(-5px);border-color:#d5a63c;box-shadow:0 8px 22px #d5a63c33}
 footer{text-align:center;background:#18243a;padding:20px;color:#aaa}
+@media(max-width:600px){.hero h2{font-size:24px}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}nav a{padding:9px 12px}.btn{max-width:100%}.item{padding:18px}}
+
+/* EMPIRE OF IRAN OFFICIAL DESIGN */
+body {
+  background: #080b12;
+  color: #f4f0e5;
+  font-family: Tahoma, sans-serif;
+}
+header {
+  background: linear-gradient(135deg,#080b12,#18243a,#493512);
+  padding: 55px 20px;
+  text-align: center;
+  border-bottom: 2px solid #d5a63c;
+}
+header h1 {
+  color: #e6bd59;
+  font-size: clamp(30px,5vw,48px);
+  text-shadow: 0 0 22px #d5a63c55;
+}
+nav {
+  background: #101722;
+  border-bottom: 1px solid #d5a63c66;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+nav a {
+  color: #f0cc70;
+  text-decoration: none;
+}
+nav a:hover {
+  color: white;
+}
+section {
+  padding: 45px 20px;
+}
+section h2 {
+  color: #e6bd59;
+}
+.item {
+  background: linear-gradient(145deg,#151d2a,#0d121c);
+  border: 1px solid #b58a36;
+  border-radius: 16px;
+}
+.btn {
+  background: linear-gradient(135deg,#d5a63c,#8c6420);
+  color: #101010;
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 20px;
+  display: inline-block;
+}
+footer {
+  background: #080b12;
+  border-top: 1px solid #d5a63c;
+}
+
 </style>
 </head>
 <body>
@@ -30,11 +91,16 @@ footer{text-align:center;background:#18243a;padding:20px;color:#aaa}
 <a href="#home">خانه</a>
 <a href="#about">درباره بازی</a>
 <a href="#features">امکانات</a>
+<a href="#news">اخبار</a>
+<a href="#store">فروشگاه</a>
+<a href="#downloads">دانلود بازی</a>
+<a href="#account">حساب کاربری</a>
 </nav>
 <div class="hero" id="home">
 <h2>به امپراتوری ایران خوش آمدید</h2>
 <p>یک جهان سه‌بعدی آنلاین با شهرها، بازیکنان و ماجراجویی‌های مختلف</p>
-<a class="btn" href="/world/tehran/">ورود به دنیای بازی</a>
+<a class="btn" href="#store">مشاهده فروشگاه</a>
+<a class="btn" href="#downloads">دانلود بازی</a>
 </div>
 <section id="about">
 <h2>درباره امپراتوری ایران</h2>
@@ -51,7 +117,141 @@ footer{text-align:center;background:#18243a;padding:20px;color:#aaa}
 <div class="item">💬 گفت‌وگوی آنلاین</div>
 </div>
 </section>
+ <section id="news"><h2>آخرین اخبار امپراتوری ایران</h2><div class="features"><div class="item">📰 اخبار توسعه بازی<br><p>گزارش پیشرفت ساخت بازی به‌زودی منتشر می‌شود.</p></div><div class="item">🛠️ به‌روزرسانی‌ها<br><p>جزئیات نسخه‌های جدید در این بخش قرار می‌گیرد.</p></div><div class="item">📢 اطلاعیه‌ها<br><p>اطلاعیه‌های رسمی امپراتوری ایران را از اینجا دنبال کنید.</p></div></div></section>
+
+<section id="store">
+<h2>فروشگاه رسمی امپراتوری ایران</h2>
+<p>خودروها، عضویت پرمیوم و بسته‌های ویژه بازی</p>
+<div class="features">
+<div class="item">
+<h3>🚘 نمایشگاه خودرو</h3>
+<p>مشاهده و انتخاب خودروهای ویژه بازی</p>
+<strong>قیمت: به‌زودی</strong>
+<p><a class="btn" href="#store">مشاهده خودروها</a></p>
+</div>
+<div class="item">
+<h3>👑 عضویت پرمیوم</h3>
+<p>امکانات و امتیازهای ویژه برای اعضای پرمیوم</p>
+<strong>قیمت: به‌زودی</strong>
+<p><a class="btn" href="#store">مشاهده پرمیوم</a></p>
+</div>
+<div class="item">
+<h3>🎁 پک‌های ویژه</h3>
+<p>بسته‌های اختصاصی و آیتم‌های ویژه بازی</p>
+<strong>قیمت: به‌زودی</strong>
+<p><a class="btn" href="#store">مشاهده پک‌ها</a></p>
+</div>
+</div>
+<p>توجه: این فروشگاه فعلاً نمایشی است و پرداخت واقعی فعال نیست.</p>
+</section>
+
+
+<section id="downloads">
+<h2>دانلود امپراتوری ایران</h2>
+<p>نسخه اندروید بازی و لانچر رسمی</p>
+<div id="downloadFiles" class="features"></div>
+</section>
+
+
+<section id="account">
+<h2>حساب کاربری امپراتوری ایران</h2>
+<p>برای ورود به دنیای امپراتوری ایران حساب خود را بسازید.</p>
+
+<div class="features">
+<div class="item">
+<h3>📝 ثبت‌نام</h3>
+<form id="registerForm">
+<input id="registerUsername" type="text" placeholder="نام کاربری" required minlength="3" maxlength="20">
+<input id="registerPassword" type="password" placeholder="رمز عبور (حداقل ۱۲ کاراکتر)" required minlength="12">
+<button class="btn" type="submit">ساخت حساب</button>
+</form>
+</div>
+
+<div class="item">
+<h3>🔐 ورود</h3>
+<form id="loginForm">
+<input id="loginUsername" type="text" placeholder="نام کاربری" required>
+<input id="loginPassword" type="password" placeholder="رمز عبور" required>
+<button class="btn" type="submit">ورود به حساب</button>
+</form>
+</div>
+</div>
+
+<p id="accountStatus">وضعیت اتصال: هنوز متصل نشده</p>
+</section>
+
 <footer>Empire of Iran © 2026</footer>
+
+<script>
+const accountStatus = document.getElementById("accountStatus");
+let accountSocket;
+
+function connectAccount() {
+  accountSocket = new WebSocket("ws://" + location.hostname + ":3000");
+
+  accountSocket.onopen = () => {
+    accountStatus.textContent = "اتصال به سرور برقرار شد.";
+  };
+
+  accountSocket.onmessage = (event) => {
+    const msg = JSON.parse(event.data);
+
+    if (msg.type === "connected") {
+      accountStatus.textContent = msg.message;
+    } else if (msg.type === "registered") {
+      accountStatus.textContent = msg.message;
+    } else if (msg.type === "loginSuccess") {
+      accountStatus.textContent =
+        "خوش آمدی " + msg.username + " | نقش: " + msg.role;
+    } else if (msg.type === "error") {
+      accountStatus.textContent = msg.message;
+    }
+  };
+
+  accountSocket.onclose = () => {
+    accountStatus.textContent = "اتصال به سرور قطع شد.";
+  };
+
+  accountSocket.onerror = () => {
+    accountStatus.textContent = "خطا در اتصال به سرور.";
+  };
+}
+
+function sendAccountMessage(type, username, password) {
+  if (!accountSocket || accountSocket.readyState !== WebSocket.OPEN) {
+    accountStatus.textContent = "ابتدا سرور را روشن کن.";
+    return;
+  }
+
+  accountSocket.send(JSON.stringify({
+    type,
+    username,
+    password
+  }));
+}
+
+document.getElementById("registerForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+  sendAccountMessage(
+    "register",
+    document.getElementById("registerUsername").value.trim(),
+    document.getElementById("registerPassword").value
+  );
+});
+
+document.getElementById("loginForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+  sendAccountMessage(
+    "login",
+    document.getElementById("loginUsername").value.trim(),
+    document.getElementById("loginPassword").value
+  );
+});
+
+connectAccount();
+</script>
+
+<script src="./scripts/downloads.js"></script>
 </body>
 </html>
 0
