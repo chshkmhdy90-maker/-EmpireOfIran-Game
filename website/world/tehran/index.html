@@ -21,10 +21,13 @@ body{margin:0;overflow:hidden;font-family:Tahoma}
 
 
 <button id="toggleLights" style="position:fixed;right:24px;bottom:90px;z-index:20;padding:14px;background:#333;color:white;border:0;border-radius:12px;font-size:16px">چراغ خاموش</button>
+<button id="hornButton" style="position:fixed;right:24px;bottom:25px;z-index:20;padding:14px;background:#aa5522;color:white;border:0;border-radius:12px;font-size:16px">بوق ماشین</button>
 <div id="vehicleHUD" style="display:none;position:fixed;left:18px;top:18px;z-index:30;background:rgba(0,0,0,.78);color:white;padding:12px 16px;border-radius:12px;font-family:sans-serif;min-width:145px;line-height:2">
   <div>سرعت: <span id="carSpeedHUD">۰</span> km/h</div>
   <div>سوخت: <span id="carFuelHUD">۱۰۰</span>٪</div>
   <div>سلامت: <span id="carHealthHUD">۱۰۰</span>٪</div>
+  <button id="repairCar" style="padding:8px 12px;background:#228844;color:white;border:0;border-radius:8px;font-size:15px">تعمیر ماشین</button>
+<button id="refuelCar" style="padding:8px 12px;background:#2266aa;color:white;border:0;border-radius:8px;font-size:15px">سوخت‌گیری +۲۵٪</button>
 </div>
 <div id="indicatorControls" style="display:none;position:fixed;right:24px;bottom:155px;z-index:25;gap:8px">
   <button id="leftIndicator" style="padding:12px;background:#555;color:white;border:0;border-radius:10px">راهنمای چپ</button>
@@ -69,7 +72,7 @@ import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.m
 import { GLTFLoader } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js";
 import { createBuilding } from "./scripts/buildings.js";
 import { createTestCar } from "./scripts/test-car.js";
-import { createVehicle, enterVehicle, exitVehicle, toggleEngine, updateVehicle } from "./systems/vehicles/vehicles.js";
+import { createVehicle, enterVehicle, exitVehicle, toggleEngine, updateVehicle, repairVehicle, refuelVehicle } from "./systems/vehicles/vehicles.js";
 import { EmpireMultiplayer } from "./scripts/multiplayer.js";
 import { addIranLand } from "../iran/scripts/map/iran-land.js";
 import { addProvinceBorders } from "../iran/scripts/map/province-borders.js";
@@ -82,8 +85,80 @@ import { RemotePlayers } from "./scripts/multiplayer/remote-players.js";
 const scene=new THREE.Scene();
 const testCar = createTestCar(THREE, scene);
 const managedTestCar = createVehicle("خودروی تهران", "sedan", 4, 15);
+document.getElementById("refuelCar").addEventListener("click", () => {
+  if (!isDriving) {
+    document.getElementById("refuelCar").textContent = "ابتدا سوار ماشین شو";
+    return;
+  }
+
+  const fuelBefore = managedTestCar.fuel;
+  const fuel = refuelVehicle(managedTestCar.id, 25);
+
+  if (fuel === false) {
+    document.getElementById("refuelCar").textContent = "سوخت‌گیری ناموفق";
+    return;
+  }
+
+  document.getElementById("carFuelHUD").textContent = Math.round(fuel);
+
+  document.getElementById("refuelCar").textContent =
+    fuel > fuelBefore ? "سوخت اضافه شد" : "باک پر است";
+});
+
+
+document.getElementById("repairCar").addEventListener("click", () => {
+  if (!isDriving) {
+    document.getElementById("repairCar").textContent = "ابتدا سوار شو";
+    return;
+  }
+
+  const health = repairVehicle(managedTestCar.id, 100);
+
+  if (health !== false) {
+    document.getElementById("carHealthHUD").textContent = Math.round(health);
+    document.getElementById("repairCar").textContent = "ماشین تعمیر شد";
+  }
+});
+
 
 let isDriving = false;
+
+document.getElementById("hornButton").addEventListener("click", () => {
+  const button = document.getElementById("hornButton");
+
+  if (!isDriving) {
+    button.textContent = "ابتدا سوار شو";
+    return;
+  }
+
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    const audio = new AudioCtx();
+    const oscillator = audio.createOscillator();
+    const gain = audio.createGain();
+    const now = audio.currentTime;
+
+    oscillator.type = "sawtooth";
+    oscillator.frequency.setValueAtTime(420, now);
+    oscillator.frequency.setValueAtTime(350, now + 0.12);
+
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.exponentialRampToValueAtTime(0.15, now + 0.02);
+    gain.gain.setValueAtTime(0.15, now + 0.25);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.35);
+
+    oscillator.connect(gain);
+    gain.connect(audio.destination);
+    oscillator.start(now);
+    oscillator.stop(now + 0.36);
+    oscillator.onended = () => audio.close();
+
+    button.textContent = "بوق!";
+  } catch (error) {
+    button.textContent = "صدا پخش نشد";
+  }
+});
+
 
 document.getElementById("enterCar").addEventListener("click", () => {
   if (!isDriving) {
