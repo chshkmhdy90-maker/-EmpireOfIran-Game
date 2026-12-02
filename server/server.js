@@ -9,6 +9,7 @@ const FILE = path.join(__dirname, "data", "accounts.json");
 
 const data = JSON.parse(fs.readFileSync(FILE, "utf8"));
 const players = new Map();
+const loginAttempts = new Map();
 const wss = new WebSocket.Server({ port: PORT });
 
 function saveAccounts() {
@@ -32,13 +33,26 @@ function findUser(username) {
 }
 
 function verify(password, user) {
-  const hash = crypto.scryptSync(password, user.salt, 64);
-  return crypto.timingSafeEqual(hash, Buffer.from(user.hash, "hex"));
+  try {
+    if (
+      typeof user.salt !== "string" ||
+      typeof user.hash !== "string" ||
+      !/^[a-f0-9]{32}$/i.test(user.salt) ||
+      !/^[a-f0-9]{128}$/i.test(user.hash)
+    ) return false;
+
+    const hash = crypto.scryptSync(password, user.salt, 64);
+    const savedHash = Buffer.from(user.hash, "hex");
+    return crypto.timingSafeEqual(hash, savedHash);
+  } catch {
+    return false;
+  }
 }
 
 wss.on("connection", ws => {
   const id = crypto.randomUUID();
   const player = { id, ws, username: null, role: "player", x: 0, y: 0, z: 0 };
+  const remoteAddress = ws._socket?.remoteAddress || "unknown";
   players.set(id, player);
 
   send(ws, { type: "connected", message: "به امپراتوری ایران خوش آمدی" });
@@ -68,13 +82,47 @@ wss.on("connection", ws => {
 
       if (msg.type === "login") {
         if (player.username) return;
+
+        const now = Date.now();
+        let attempt = loginAttempts.get(remoteAddress);
+
+        if (attempt && attempt.blockedUntil > now) {
+          return send(ws, { type: "error", message: "تلاش‌های ورود زیاد است؛ یک دقیقه دیگر تلاش کن" });
+        }
+        if (attempt && attempt.blockedUntil && attempt.blockedUntil <= now) {
+          loginAttempts.delete(remoteAddress);
+          attempt = undefined;
+        }
+        if (attempt && now - attempt.firstAttempt > 10 * 60 * 1000) {
+          loginAttempts.delete(remoteAddress);
+        }
         const username = String(msg.username || "");
         const password = String(msg.password || "");
         const user = findUser(username);
 
         if (!user || !verify(password, user)) {
-          return send(ws, { type: "error", message: "نام کاربری یا رمز اشتباه است" });
+          const failedAt = Date.now();
+          let record = loginAttempts.get(remoteAddress);
+
+          if (!record || failedAt - record.firstAttempt > 10 * 60 * 1000) {
+            record = { count: 0, firstAttempt: failedAt, blockedUntil: 0 };
+          }
+
+          record.count++;
+          if (record.count >= 5) {
+            record.blockedUntil = failedAt + 60 * 1000;
+          }
+
+          loginAttempts.set(remoteAddress, record);
+          return send(ws, {
+            type: "error",
+            message: record.blockedUntil
+              ? "۵ تلاش ناموفق؛ یک دقیقه دیگر تلاش کن"
+              : "نام کاربری یا رمز اشتباه است"
+          });
         }
+
+        loginAttempts.delete(remoteAddress);
 
         if ([...players.values()].some(p => p.username === username)) {
           return send(ws, { type: "error", message: "این حساب اکنون وارد بازی است" });
@@ -82,11 +130,18 @@ wss.on("connection", ws => {
 
         player.username = user.username;
         player.role = user.role;
+
+        if (!Number.isSafeInteger(user.cash) || user.cash < 0) user.cash = 10000;
+        if (!Number.isSafeInteger(user.bank) || user.bank < 0) user.bank = 0;
+        saveAccounts();
+
         send(ws, {
           type: "loginSuccess",
           id,
           username: player.username,
           role: player.role,
+          cash: user.cash,
+          bank: user.bank,
           players: [...players.values()]
             .filter(p => p.username && p.id !== id)
             .map(p => ({ id: p.id, username: p.username, role: p.role, x: p.x, y: p.y, z: p.z }))
@@ -103,6 +158,131 @@ wss.on("connection", ws => {
         return send(ws, { type: "error", message: "ابتدا وارد حساب شو" });
       }
 
+      const account = findUser(player.username);
+      if (!Number.isSafeInteger(account.cash) || account.cash < 0) account.cash = 10000;
+      if (!Number.isSafeInteger(account.bank) || account.bank < 0) account.bank = 0;
+
+      if (msg.type === "bankInfo") {
+        saveAccounts();
+        return send(ws, { type: "bankUpdated", cash: account.cash, bank: account.bank });
+      }
+
+      if (["bankDeposit", "bankWithdraw", "bankTransfer"].includes(msg.type)) {
+        const transactionId = String(msg.transactionId || "");
+        if (!/^[a-zA-Z0-9_-]{8,100}$/.test(transactionId)) {
+          return send(ws, { type: "error", message: "شناسه تراکنش معتبر نیست" });
+        }
+        if (!Array.isArray(account.bankTransactions)) account.bankTransactions = [];
+        if (account.bankTransactions.includes(transactionId)) {
+          return send(ws, {
+            type: "bankUpdated",
+            cash: account.cash,
+            bank: account.bank,
+            duplicate: true
+          });
+        }
+        const amount = Number(msg.amount);
+        if (!Number.isSafeInteger(amount) || amount <= 0 || amount > 1000000000) {
+          return send(ws, { type: "error", message: "مبلغ نامعتبر است" });
+        }
+
+        if (msg.type === "bankDeposit") {
+          if (account.cash < amount) return send(ws, { type: "error", message: "پول نقد کافی نیست" });
+          if (!Number.isSafeInteger(account.bank + amount)) return send(ws, { type: "error", message: "سقف موجودی بانک پر شده است" });
+          account.cash -= amount;
+          account.bank += amount;
+        } else if (msg.type === "bankWithdraw") {
+          if (account.bank < amount) return send(ws, { type: "error", message: "موجودی بانک کافی نیست" });
+          if (!Number.isSafeInteger(account.cash + amount)) return send(ws, { type: "error", message: "سقف پول نقد پر شده است" });
+          account.bank -= amount;
+          account.cash += amount;
+        } else {
+          const target = findUser(String(msg.username || ""));
+          if (!target || target.username === account.username) {
+            return send(ws, { type: "error", message: "حساب مقصد معتبر نیست" });
+          }
+          if (account.bank < amount) return send(ws, { type: "error", message: "موجودی بانک کافی نیست" });
+          if (!Number.isSafeInteger(target.bank) || target.bank < 0) target.bank = 0;
+          if (!Number.isSafeInteger(target.bank + amount)) return send(ws, { type: "error", message: "موجودی حساب مقصد بیش از حد مجاز است" });
+          account.bank -= amount;
+          target.bank += amount;
+        }
+
+        account.bankTransactions.push(transactionId);
+        if (account.bankTransactions.length > 100) {
+          account.bankTransactions.splice(0, account.bankTransactions.length - 100);
+        }
+        saveAccounts();
+        return send(ws, {
+          type: "bankUpdated",
+          cash: account.cash,
+          bank: account.bank
+        });
+      }
+
+
+      if (msg.type === "houseList" || msg.type === "buyHouse" || msg.type === "houseLock") {
+        const account = findUser(player.username);
+        if (!account) return send(ws, { type: "error", message: "حساب پیدا نشد" });
+
+        if (!Number.isSafeInteger(account.cash) || account.cash < 0) account.cash = 10000;
+        if (!Number.isSafeInteger(account.bank) || account.bank < 0) account.bank = 0;
+        if (!data.houses || typeof data.houses !== "object" || Array.isArray(data.houses)) {
+          data.houses = {};
+        }
+
+        const catalog = [
+          { id: 1, name: "خانه نقلی", price: 5000, category: "ordinary", garage: false },
+          { id: 2, name: "خانه معمولی", price: 15000, category: "ordinary", garage: false },
+          { id: 3, name: "خانه لوکس", price: 100000, category: "luxury", garage: true },
+          { id: 4, name: "ویلای لوکس", price: 250000, category: "luxury", garage: true }
+        ];
+
+        if (msg.type === "houseList") {
+          return send(ws, {
+            type: "houseList",
+            houses: catalog.map(h => ({ ...h, owner: data.houses[h.id]?.owner || null, locked: data.houses[h.id]?.locked ?? true })),
+            cash: account.cash,
+            username: account.username
+          });
+        }
+
+        if (msg.type === "houseLock") {
+          const houseId = Number(msg.houseId);
+          const owned = data.houses[houseId];
+          if (!owned || owned.owner !== account.username) {
+            return send(ws, { type: "error", message: "فقط صاحب خانه می‌تواند قفل را تغییر دهد" });
+          }
+          owned.locked = Boolean(msg.locked);
+          saveAccounts();
+          return send(ws, {
+            type: "houseLockUpdated",
+            houseId,
+            locked: owned.locked
+          });
+        }
+
+        const house = catalog.find(h => h.id === Number(msg.houseId));
+        if (!house) return send(ws, { type: "error", message: "خانه معتبر نیست" });
+        if (data.houses[house.id]?.owner) {
+          return send(ws, { type: "error", message: "این خانه قبلاً خریداری شده است" });
+        }
+        if (account.cash < house.price) {
+          return send(ws, { type: "error", message: "پول نقد کافی نیست" });
+        }
+
+        account.cash -= house.price;
+        data.houses[house.id] = { owner: account.username, locked: true };
+        saveAccounts();
+
+        return send(ws, {
+          type: "housePurchased",
+          houseId: house.id,
+          houseName: house.name,
+          cash: account.cash
+        });
+      }
+
       if (msg.type === "move") {
         player.x = Number(msg.x) || 0;
         player.y = Number(msg.y) || 0;
@@ -111,6 +291,36 @@ wss.on("connection", ws => {
           type: "playerMoved",
           player: { id, username: player.username, x: player.x, y: player.y, z: player.z }
         }, ws);
+      }
+
+      if (msg.type === "voiceSignal") {
+        const targetId = String(msg.targetId || "");
+        const signal = msg.signal;
+
+        if (!player.username) {
+          return send(ws, { type: "error", message: "ابتدا وارد حساب شو" });
+        }
+
+        if (!targetId || targetId === id || !signal || typeof signal !== "object") {
+          return send(ws, { type: "error", message: "درخواست صوتی نامعتبر است" });
+        }
+
+        const target = players.get(targetId);
+        if (!target || !target.username) {
+          return send(ws, { type: "error", message: "بازیکن مقصد آنلاین نیست" });
+        }
+
+        const signalText = JSON.stringify(signal);
+        if (signalText.length > 20000) {
+          return send(ws, { type: "error", message: "پیام صوتی بیش از حد بزرگ است" });
+        }
+
+        send(target.ws, {
+          type: "voiceSignal",
+          fromId: id,
+          signal
+        });
+        return;
       }
 
       if (msg.type === "chat") {
