@@ -1,16 +1,50 @@
 const WebSocket = require("ws");
+const http = require("http");
+const AddressAPI = require("./address-system/api");
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
+const EmpireAddressSystem = require("./address-system");
 
 const PORT = Number(process.env.PORT) || 3000;
 const MAX_ADMINS = 6;
 const FILE = path.join(__dirname, "data", "accounts.json");
 
+fs.mkdirSync(path.dirname(FILE), { recursive: true });
+if (!fs.existsSync(FILE)) {
+  fs.writeFileSync(FILE, JSON.stringify({ users: [] }, null, 2), { mode: 0o600 });
+}
 const data = JSON.parse(fs.readFileSync(FILE, "utf8"));
 const players = new Map();
 const loginAttempts = new Map();
-const wss = new WebSocket.Server({ port: PORT });
+const httpServer = http.createServer((req, res) => {
+  if (req.method === "GET" && req.url === "/api/servers") {
+    res.writeHead(200, {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Origin": "*"
+    });
+    return res.end(JSON.stringify({
+      success: true,
+      servers: AddressAPI.getServers()
+    }));
+  }
+
+  res.writeHead(404, { "Content-Type": "application/json; charset=utf-8" });
+  res.end(JSON.stringify({ success: false, message: "Not Found" }));
+});
+
+const wss = new WebSocket.Server({ server: httpServer });
+
+httpServer.listen(PORT);
+wss.on("listening", () => {
+  const registeredServer = EmpireAddressSystem.registerServer(
+    "Empire of Iran Main Server",
+    process.env.PUBLIC_HOST || "127.0.0.1",
+    PORT
+  );
+  console.log("Empire Server Address:", registeredServer.address);
+});
+
 
 function saveAccounts() {
   fs.writeFileSync(FILE, JSON.stringify(data, null, 2), { mode: 0o600 });

@@ -1,0 +1,9 @@
+data/
+*.log
+*.backup
+*.bak
+*.before-*
+*.pre-auth.backup
+change-owner-password.js
+setup-owner.js
+node_modules/

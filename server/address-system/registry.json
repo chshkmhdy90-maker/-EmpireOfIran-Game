@@ -1,0 +1,14 @@
+{
+  "name": "Empire Address Registry",
+  "version": 1,
+  "servers": [
+    {
+      "id": "empire-0d7a8b3fb226",
+      "name": "Empire of Iran Main Server",
+      "address": "empire-0d7a8b3fb226.empire-server",
+      "host": "127.0.0.1",
+      "port": 3000,
+      "status": "registered"
+    }
+  ]
+}
