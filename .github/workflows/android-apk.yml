@@ -37,6 +37,15 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Prepare optimized website
+        run: |
+          mkdir -p build/website
+          cp -a website/. build/website/
+          rm -f \
+            build/website/world/iran/data/roads/iran-roads.geojson \
+            build/website/world/iran/data/roads/iran-drivable-roads.geojson \
+            build/website/world/iran/data/roads/iran-drivable-network.geojson
+
       - name: Sync Capacitor
         run: npx cap sync android
 

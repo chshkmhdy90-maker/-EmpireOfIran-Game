@@ -11,7 +11,7 @@ body{margin:0;overflow:hidden;font-family:Tahoma}
 <script type="importmap">
 {
   "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+    "three": "../../vendor/three/build/three.module.js"
   }
 }
 </script>
@@ -76,8 +76,8 @@ window.addEventListener("unhandledrejection", e => {
 import * as EmpireSystems from "./systems/index.js";
 window.EmpireSystems = EmpireSystems;
 
-import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
-import { GLTFLoader } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js";
+import * as THREE from "../../vendor/three/build/three.module.js";
+import { GLTFLoader } from "../../vendor/three/examples/jsm/loaders/GLTFLoader.js";
 import { createBuilding } from "./scripts/buildings.js";
 import { createTestCar } from "./scripts/test-car.js";
 import { createVehicle, enterVehicle, exitVehicle, toggleEngine, updateVehicle, repairVehicle, refuelVehicle } from "./systems/vehicles/vehicles.js";
