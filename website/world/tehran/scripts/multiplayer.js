@@ -1,4 +1,5 @@
-const SERVER_URL = "ws://127.0.0.1:3000";
+import { EMPIRE_SERVER } from "./server-config.js";
+const SERVER_URL = EMPIRE_SERVER.socketUrl;
 
 export class EmpireMultiplayer {
   constructor() {
@@ -35,6 +36,13 @@ export class EmpireMultiplayer {
         try {
           data = JSON.parse(event.data);
         } catch {
+          return;
+        }
+
+        if (data.type === "voiceSignal") {
+          if (typeof this.onVoiceSignal === "function") {
+            this.onVoiceSignal(data.fromId, data.signal);
+          }
           return;
         }
 
@@ -82,6 +90,45 @@ export class EmpireMultiplayer {
   move(x, y, z) {
     if (!this.authenticated) return false;
     return this.send({ type: "move", x, y, z });
+  }
+
+  bankInfo() {
+    return this.send({ type: "bankInfo" });
+  }
+
+  createBankTransactionId() {
+    if (globalThis.crypto && typeof globalThis.crypto.randomUUID === "function") {
+      return globalThis.crypto.randomUUID();
+    }
+    return Date.now().toString(36) + "-" +
+      Math.random().toString(36).slice(2) + "-" +
+      Math.random().toString(36).slice(2);
+  }
+
+  deposit(amount) {
+    return this.send({ type: "bankDeposit", amount, transactionId: this.createBankTransactionId() });
+  }
+
+  withdraw(amount) {
+    return this.send({ type: "bankWithdraw", amount, transactionId: this.createBankTransactionId() });
+  }
+
+  transfer(username, amount) {
+    return this.send({ type: "bankTransfer", username, amount, transactionId: this.createBankTransactionId() });
+  }
+
+  houseList() {
+    return this.send({ type: "houseList" });
+  }
+
+  buyHouse(houseId) {
+    if (!this.authenticated) return false;
+    return this.send({ type: "buyHouse", houseId });
+  }
+
+  setHouseLock(houseId, locked) {
+    if (!this.authenticated) return false;
+    return this.send({ type: "houseLock", houseId, locked });
   }
 
   chat(text) {

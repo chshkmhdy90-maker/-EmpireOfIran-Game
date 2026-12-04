@@ -5,7 +5,7 @@ const CENTER_LON = 53.3575;
 const CENTER_LAT = 32.47;
 
 export async function addIranCityCenters(scene) {
-  const url = new URL("../../data/cities/iran-city-centers.geojson", import.meta.url);
+  const url = new URL("../../data/cities/iran-official-cities-mapped.geojson", import.meta.url);
   const response = await fetch(url);
 
   if (!response.ok) {
@@ -35,8 +35,22 @@ export async function addIranCityCenters(scene) {
 
   const cityPoints = new THREE.Points(geometry, material);
   cityPoints.name = "IranCityCenters";
+
+  // نگهداری مشخصات هر شهر برای انتخاب شهر روی نقشه
+  cityPoints.userData.cityFeatures = data.features.map((feature, index) => {
+    const [longitude, latitude] = feature.geometry.coordinates;
+    return {
+      index,
+      id: feature.properties.id,
+      name: feature.properties.name,
+      province: feature.properties.province,
+      longitude,
+      latitude
+    };
+  });
+
   scene.add(cityPoints);
 
-  console.log("مراکز اداری اضافه‌شده:", data.features.length);
+  console.log("مراکز شهرهای رسمی اضافه‌شده:", data.features.length);
   return cityPoints;
 }

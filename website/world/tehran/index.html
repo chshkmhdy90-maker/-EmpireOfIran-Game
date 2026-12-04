@@ -26,9 +26,12 @@ body{margin:0;overflow:hidden;font-family:Tahoma}
   <div>سرعت: <span id="carSpeedHUD">۰</span> km/h</div>
   <div>سوخت: <span id="carFuelHUD">۱۰۰</span>٪</div>
   <div>سلامت: <span id="carHealthHUD">۱۰۰</span>٪</div>
+  <div>دنده: <span id="carGearHUD">۱</span></div>
   <button id="repairCar" style="padding:8px 12px;background:#228844;color:white;border:0;border-radius:8px;font-size:15px">تعمیر ماشین</button>
 <button id="refuelCar" style="padding:8px 12px;background:#2266aa;color:white;border:0;border-radius:8px;font-size:15px">سوخت‌گیری +۲۵٪</button>
 </div>
+
+
 <div id="indicatorControls" style="display:none;position:fixed;right:24px;bottom:155px;z-index:25;gap:8px">
   <button id="leftIndicator" style="padding:12px;background:#555;color:white;border:0;border-radius:10px">راهنمای چپ</button>
   <button id="rightIndicator" style="padding:12px;background:#555;color:white;border:0;border-radius:10px">راهنمای راست</button>
@@ -36,6 +39,11 @@ body{margin:0;overflow:hidden;font-family:Tahoma}
 </div>
 <button id="enterCar" style="position:fixed;right:24px;bottom:30px;z-index:20;padding:14px;background:#1769aa;color:white;border:0;border-radius:12px;font-size:16px">سوار خودرو</button>
 <div id="joystick"><div id="stick"></div></div>
+<button id="houseActionBtn" style="position:fixed;right:24px;bottom:35px;z-index:30;padding:14px 18px;border-radius:12px;background:#6b3f24;color:white;border:2px solid #ffffff88;font-size:16px">ورود به خانه</button>
+<button id="garageActionBtn" style="position:fixed;right:24px;bottom:95px;z-index:30;padding:14px 18px;border-radius:12px;background:#555;color:white;border:2px solid #ffffff88;font-size:16px;display:none">باز کردن درِ گاراژ</button>
+
+<button id="garageParkBtn" style="position:fixed;right:24px;bottom:155px;z-index:30;padding:14px 18px;border-radius:12px;background:#286b45;color:white;border:2px solid #ffffff88;font-size:16px;display:none">پارک خودرو</button>
+
 <style>
 #joystick {
  position:fixed; left:25px; bottom:25px;
@@ -187,6 +195,7 @@ document.getElementById("enterCar").addEventListener("click", () => {
     document.getElementById("enterCar").textContent = "سوار خودرو";
   }
 });
+
 
 function chooseIndicator(mode) {
   if (!isDriving) return;
@@ -362,13 +371,358 @@ line.position.set(0,.06,z);
 scene.add(line);
 }
 
+const houseBuildings = [];
+
 for (const x of [-24, 24, -42, 42]) {
   for (let z = -120; z < 140; z += 18) {
     if (Math.abs(z + 45) < 25 || Math.abs(z - 35) < 16) continue;
     const floors = 3 + Math.floor(Math.random() * 6);
-    createBuilding(scene, x, z, 12, 12, floors);
+    const building = createBuilding(scene, x, z, 12, 12, floors);
+
+    if (houseBuildings.length < 4) {
+      const houseId = houseBuildings.length + 1;
+      const door = new THREE.Mesh(
+        new THREE.BoxGeometry(2, 3, 0.25),
+        new THREE.MeshStandardMaterial({ color: 0x6b3f24 })
+      );
+      door.position.set(x, 1.5, z + 6.15);
+      scene.add(door);
+
+      let garage = null;
+
+      if (houseId === 3 || houseId === 4) {
+        garage = new THREE.Group();
+
+        const garageMaterial = new THREE.MeshStandardMaterial({
+          color: 0x777777
+        });
+
+        const garageFloor = new THREE.Mesh(
+          new THREE.BoxGeometry(7, 0.2, 8),
+          new THREE.MeshStandardMaterial({ color: 0x555555 })
+        );
+        garageFloor.position.set(0, 0.1, 0);
+        garage.add(garageFloor);
+
+        const garageRoof = new THREE.Mesh(
+          new THREE.BoxGeometry(7, 0.3, 8),
+          garageMaterial
+        );
+        garageRoof.position.set(0, 3.2, 0);
+        garage.add(garageRoof);
+
+        for (const side of [-1, 1]) {
+          const wall = new THREE.Mesh(
+            new THREE.BoxGeometry(0.25, 3, 8),
+            garageMaterial
+          );
+          wall.position.set(side * 3.375, 1.5, 0);
+          garage.add(wall);
+        }
+
+        const backWall = new THREE.Mesh(
+          new THREE.BoxGeometry(7, 3, 0.25),
+          garageMaterial
+        );
+        backWall.position.set(0, 1.5, -3.875);
+        garage.add(backWall);
+
+        const shutter = new THREE.Mesh(
+          new THREE.BoxGeometry(6.7, 2.8, 0.18),
+          new THREE.MeshStandardMaterial({
+            color: 0xaaaaaa,
+            metalness: 0.7,
+            roughness: 0.35
+          })
+        );
+        shutter.position.set(0, 1.5, 3.9);
+        garage.add(shutter);
+
+        garage.position.set(x + 10, 0, z);
+        scene.add(garage);
+
+        garage.userData = {
+          houseId,
+          shutter,
+          isOpen: false
+        };
+      }
+
+      houseBuildings.push({
+        id: houseId,
+        building,
+        door,
+        garage,
+        x,
+        z
+      });
+    }
   }
 }
+
+
+
+// کنترل گاراژ خانه‌های لوکس
+let nearbyOwnedGarage = null;
+const garageActionBtn = document.getElementById("garageActionBtn");
+
+garageActionBtn.addEventListener("click", () => {
+  if (!nearbyOwnedGarage) return;
+
+  const data = nearbyOwnedGarage.garage.userData;
+  data.isOpen = !data.isOpen;
+  data.targetY = data.isOpen ? 4.4 : 1.5;
+
+  garageActionBtn.textContent = data.isOpen
+    ? "بستن درِ گاراژ"
+    : "باز کردن درِ گاراژ";
+});
+
+
+// پارک و بیرون‌آوردن خودرو در گاراژ خانه لوکس
+const garageParkBtn = document.getElementById("garageParkBtn");
+
+garageParkBtn.addEventListener("click", () => {
+  const entrance = nearbyOwnedGarage;
+  if (!entrance || !entrance.garage) return;
+
+  const data = entrance.garage.userData;
+  if (!data.isOpen) {
+    garageParkBtn.textContent = "اول کرکره را باز کن";
+    return;
+  }
+
+  if (isDriving) {
+    const distance = Math.hypot(
+      testCar.position.x - (entrance.x + 10),
+      testCar.position.z - entrance.z
+    );
+
+    if (distance > 10) {
+      garageParkBtn.textContent = "با خودرو به گاراژ نزدیک شو";
+      return;
+    }
+
+    if (managedTestCar.engineOn) {
+      toggleEngine(managedTestCar.id);
+    }
+
+    exitVehicle(managedTestCar.id);
+    isDriving = false;
+    carSpeed = 0;
+    player.visible = true;
+
+    testCar.position.set(entrance.x + 10, 0, entrance.z);
+    testCar.rotation.y = Math.PI;
+    managedTestCar.speed = 0;
+    managedTestCar.position.x = testCar.position.x;
+    managedTestCar.position.z = testCar.position.z;
+    managedTestCar.rotation = testCar.rotation.y;
+    updateVehicle(managedTestCar.id, 1);
+
+    player.position.set(entrance.x + 15, 0, entrance.z + 2);
+    data.carParked = true;
+    garageParkBtn.textContent = "خودرو داخل گاراژ پارک شد";
+  } else if (data.carParked) {
+    testCar.position.set(entrance.x + 10, 0, entrance.z + 5.5);
+    managedTestCar.position.x = testCar.position.x;
+    managedTestCar.position.z = testCar.position.z;
+    managedTestCar.rotation = testCar.rotation.y;
+    updateVehicle(managedTestCar.id, 1);
+
+    data.carParked = false;
+    player.position.set(testCar.position.x + 2.5, 0, testCar.position.z);
+    garageParkBtn.textContent = "خودرو از گاراژ خارج شد";
+  } else {
+    garageParkBtn.textContent = "اول سوار خودرو شو";
+  }
+});
+
+// فضای داخلی خانه‌ها
+const houseInterior = new THREE.Group();
+const interiorFloor = new THREE.Mesh(
+  new THREE.BoxGeometry(12, 0.3, 12),
+  new THREE.MeshStandardMaterial({ color: 0x9b8b76 })
+);
+interiorFloor.position.set(0, -0.15, 0);
+houseInterior.add(interiorFloor);
+
+const interiorWallMaterial = new THREE.MeshStandardMaterial({ color: 0xd8c9ae });
+const interiorWalls = [
+  [0, 2, -6, 12, 4, 0.25],
+  [-6, 2, 0, 0.25, 4, 12],
+  [6, 2, 0, 0.25, 4, 12],
+  [0, 2, 6, 12, 4, 0.25]
+];
+
+for (const [x, y, z, w, h, d] of interiorWalls) {
+  const wall = new THREE.Mesh(
+    new THREE.BoxGeometry(w, h, d),
+    interiorWallMaterial
+  );
+  wall.position.set(x, y, z);
+  houseInterior.add(wall);
+}
+
+
+// وسایل فضای داخلی خانه
+{
+  const interiorFurnitureAdded = true;
+
+  const sofaMaterial = new THREE.MeshStandardMaterial({ color: 0x594236 });
+  const cushionMaterial = new THREE.MeshStandardMaterial({ color: 0xb58a65 });
+  const woodMaterial = new THREE.MeshStandardMaterial({ color: 0x704522 });
+  const mattressMaterial = new THREE.MeshStandardMaterial({ color: 0xd8d2c5 });
+
+  // مبل
+  const sofaBase = new THREE.Mesh(
+    new THREE.BoxGeometry(3, 0.6, 1),
+    sofaMaterial
+  );
+  sofaBase.position.set(-3, 0.45, -3);
+  houseInterior.add(sofaBase);
+
+  const sofaBack = new THREE.Mesh(
+    new THREE.BoxGeometry(3, 1.1, 0.3),
+    sofaMaterial
+  );
+  sofaBack.position.set(-3, 1.1, -3.35);
+  houseInterior.add(sofaBack);
+
+  for (const x of [-4.35, -1.65]) {
+    const arm = new THREE.Mesh(
+      new THREE.BoxGeometry(0.3, 0.8, 1),
+      sofaMaterial
+    );
+    arm.position.set(x, 0.8, -3);
+    houseInterior.add(arm);
+  }
+
+  // تخت
+  const bedBase = new THREE.Mesh(
+    new THREE.BoxGeometry(2.8, 0.45, 3.5),
+    woodMaterial
+  );
+  bedBase.position.set(3.2, 0.35, -3);
+  houseInterior.add(bedBase);
+
+  const mattress = new THREE.Mesh(
+    new THREE.BoxGeometry(2.6, 0.3, 3.3),
+    mattressMaterial
+  );
+  mattress.position.set(3.2, 0.72, -3);
+  houseInterior.add(mattress);
+
+  const pillow = new THREE.Mesh(
+    new THREE.BoxGeometry(1.2, 0.18, 0.6),
+    cushionMaterial
+  );
+  pillow.position.set(3.2, 0.95, -4.1);
+  houseInterior.add(pillow);
+
+  // میز
+  const tableTop = new THREE.Mesh(
+    new THREE.BoxGeometry(2, 0.18, 1.2),
+    woodMaterial
+  );
+  tableTop.position.set(-2.5, 1, 2);
+  houseInterior.add(tableTop);
+
+  for (const x of [-3.3, -1.7]) {
+    for (const z of [1.6, 2.4]) {
+      const leg = new THREE.Mesh(
+        new THREE.BoxGeometry(0.15, 1, 0.15),
+        woodMaterial
+      );
+      leg.position.set(x, 0.5, z);
+      houseInterior.add(leg);
+    }
+  }
+
+  // کمد
+  const wardrobe = new THREE.Mesh(
+    new THREE.BoxGeometry(1.6, 2.5, 1),
+    woodMaterial
+  );
+  wardrobe.position.set(4.5, 1.25, 1.5);
+  houseInterior.add(wardrobe);
+
+  const wardrobeDoor = new THREE.Mesh(
+    new THREE.BoxGeometry(0.06, 2.2, 0.4),
+    cushionMaterial
+  );
+  wardrobeDoor.position.set(3.65, 1.3, 1.5);
+  houseInterior.add(wardrobeDoor);
+}
+\nhouseInterior.position.set(10000, 0, 10000);
+houseInterior.visible = false;
+scene.add(houseInterior);
+
+let houseSavedPosition = null;
+let insideHouseId = null;
+
+document.getElementById("houseActionBtn").addEventListener("click", () => {
+  const button = document.getElementById("houseActionBtn");
+
+  if (insideHouseId !== null) {
+    houseInterior.visible = false;
+    player.position.copy(houseSavedPosition);
+    insideHouseId = null;
+    houseSavedPosition = null;
+    button.textContent = "ورود به خانه";
+
+    if (window.empireMP && window.empireMP.authenticated) {
+      window.empireMP.move(player.position.x, player.position.y, player.position.z);
+    }
+    return;
+  }
+
+  const houseData = window.empireHouseData || [];
+  const username = window.empireHouseUsername || "";
+
+  if (!window.empireMP || !window.empireMP.authenticated || !houseData.length) {
+    button.textContent = "ابتدا وارد حساب شو";
+    return;
+  }
+
+  let nearest = null;
+  let nearestDistance = Infinity;
+
+  for (const entrance of houseBuildings) {
+    const distance = Math.hypot(
+      player.position.x - entrance.x,
+      player.position.z - (entrance.z + 6.15)
+    );
+    if (distance < nearestDistance) {
+      nearestDistance = distance;
+      nearest = entrance;
+    }
+  }
+
+  if (!nearest || nearestDistance > 9) {
+    button.textContent = "به در خانه نزدیک شو";
+    return;
+  }
+
+  const house = houseData.find(h => Number(h.id) === Number(nearest.id));
+  if (!house) {
+    button.textContent = "فهرست خانه را تازه کن";
+    return;
+  }
+
+  if (house.locked && house.owner !== username) {
+    button.textContent = "خانه قفل است";
+    return;
+  }
+
+  houseSavedPosition = player.position.clone();
+  insideHouseId = house.id;
+  houseInterior.visible = true;
+  player.position.set(10000, 0, 10000);
+  button.textContent = "خروج از خانه";
+
+  window.empireMP.move(player.position.x, player.position.y, player.position.z);
+});
 
 // میدان آزادی
 const square=new THREE.Mesh(
@@ -823,6 +1177,7 @@ function stopLook(e) {
 renderer.domElement.addEventListener("pointerup",stopLook);
 renderer.domElement.addEventListener("pointercancel",stopLook);
 let carSpeed = 0;
+let automaticGear = 1;
 
 let indicatorBlinkState = false;
 let lastIndicatorBlink = 0;
@@ -858,12 +1213,19 @@ if (isDriving) {
   if (!managedTestCar.engineOn || managedTestCar.fuel <= 0 || managedTestCar.health <= 0) {
     carSpeed = 0;
   } else if (joyY > 0.08) {
-    carSpeed = Math.min(carSpeed + 0.003, 0.45);
+    const currentSpeed = Math.abs(carSpeed) * 100;
+    const acceleration = [0, 0.0038, 0.0032, 0.0027, 0.0022, 0.0018][automaticGear];
+    carSpeed = Math.min(carSpeed + acceleration, 0.45);
   } else if (joyY < -0.08) {
     carSpeed = Math.max(carSpeed - 0.006, -0.18);
   } else {
     carSpeed *= 0.96;
   }
+  const currentSpeed = Math.abs(carSpeed) * 100;
+  automaticGear = currentSpeed < 8 ? 1 :
+                  currentSpeed < 17 ? 2 :
+                  currentSpeed < 27 ? 3 :
+                  currentSpeed < 37 ? 4 : 5;
   const braking = joyY < -0.08 && carSpeed > 0;
   for (const light of testCar.userData.brakeLights || []) {
     light.material.color.setHex(braking ? 0xff2222 : 0x661111);
@@ -875,6 +1237,7 @@ if (isDriving) {
   updateVehicle(managedTestCar.id, 1);
   carSpeed = managedTestCar.speed / 100;
   document.getElementById("carSpeedHUD").textContent = Math.round(Math.abs(carSpeed) * 100);
+  document.getElementById("carGearHUD").textContent = automaticGear;
   document.getElementById("carFuelHUD").textContent = Math.round(managedTestCar.fuel);
   document.getElementById("carHealthHUD").textContent = Math.round(managedTestCar.health);
   document.getElementById("vehicleHUD").style.display = "block";
@@ -890,6 +1253,12 @@ if (isDriving) {
 }
 const movementAmount = Math.hypot(joyX, joyY);
 if (movementAmount > 0.12 && window.empireMP && window.empireMP.authenticated && Date.now() - (window.empireLastMoveAt || 0) >= 100) { window.empireMP.move(player.position.x, player.position.y, player.position.z); window.empireLastMoveAt = Date.now(); }
+if (window.empireVoice && window.empireMP?.authenticated &&
+    Date.now() - (window.empireVoiceLastCheckAt || 0) >= 300) {
+  window.empireVoice.updateProximity(player.position, 25);
+  window.empireVoiceLastCheckAt = Date.now();
+}
+
 if (movementAmount < 0.12) {
   playPlayerAnimation("Idle");
 } else if (movementAmount > 0.75) {
@@ -910,6 +1279,69 @@ const oldMoveSpeed = 0.16;
 
 
 
+
+
+// پیدا کردن گاراژ متعلق به بازیکن
+nearbyOwnedGarage = null;
+garageActionBtn.style.display = "none";
+garageParkBtn.style.display = "none";
+
+const houseDataForGarage = window.empireHouseData || [];
+const garageUsername = window.empireHouseUsername || "";
+let closestGarageDistance = Infinity;
+
+for (const entrance of houseBuildings) {
+  if (!entrance.garage) continue;
+
+  const house = houseDataForGarage.find(
+    h => Number(h.id) === Number(entrance.id)
+  );
+
+  if (
+    !house ||
+    house.owner !== garageUsername ||
+    !(house.garage === true || house.category === "luxury")
+  ) continue;
+
+  const garageX = entrance.x + 10;
+  const garageZ = entrance.z + 3.9;
+
+  const distance = Math.hypot(
+    player.position.x - garageX,
+    player.position.z - garageZ
+  );
+
+  if (distance < closestGarageDistance) {
+    closestGarageDistance = distance;
+    nearbyOwnedGarage = entrance;
+  }
+}
+
+if (nearbyOwnedGarage && closestGarageDistance < 8) {
+  garageActionBtn.style.display = "block";
+garageParkBtn.style.display = "block";
+  garageActionBtn.textContent =
+    nearbyOwnedGarage.garage.userData.isOpen
+      ? "بستن درِ گاراژ"
+      : "باز کردن درِ گاراژ";
+} else {
+  nearbyOwnedGarage = null;
+garageParkBtn.style.display = "none";
+}
+
+// حرکت نرم کرکره گاراژ
+for (const entrance of houseBuildings) {
+  if (!entrance.garage) continue;
+
+  const data = entrance.garage.userData;
+  if (data.targetY === undefined) data.targetY = 1.5;
+
+  data.shutter.position.y = THREE.MathUtils.lerp(
+    data.shutter.position.y,
+    data.targetY,
+    0.12
+  );
+}
 
 renderer.render(scene,camera);
 }

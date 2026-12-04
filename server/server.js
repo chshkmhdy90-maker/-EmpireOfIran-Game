@@ -33,7 +33,7 @@ const httpServer = http.createServer((req, res) => {
   res.end(JSON.stringify({ success: false, message: "Not Found" }));
 });
 
-const wss = new WebSocket.Server({ server: httpServer });
+const wss = new WebSocket.Server({ server: httpServer, maxPayload: 64 * 1024 });
 
 httpServer.listen(PORT);
 wss.on("listening", () => {
@@ -91,9 +91,34 @@ wss.on("connection", ws => {
 
   send(ws, { type: "connected", message: "به امپراتوری ایران خوش آمدی" });
 
+  let messageWindow = Date.now();
+  let messageCount = 0;
+
   ws.on("message", raw => {
+    const now = Date.now();
+    if (now - messageWindow >= 1000) {
+      messageWindow = now;
+      messageCount = 0;
+    }
+    messageCount++;
+    if (messageCount > 30) {
+      ws.close(1008, "Rate limit exceeded");
+      return;
+    }
+
     try {
       const msg = JSON.parse(raw.toString());
+
+      if (
+        msg.type !== "register" &&
+        msg.type !== "login" &&
+        !player.username
+      ) {
+        return send(ws, {
+          type: "error",
+          message: "ابتدا وارد حساب شو"
+        });
+      }
 
       if (msg.type === "register") {
         const username = String(msg.username || "");
@@ -193,6 +218,11 @@ wss.on("connection", ws => {
       }
 
       const account = findUser(player.username);
+      if (!account) {
+        player.username = null;
+        player.role = "player";
+        return send(ws, { type: "error", message: "حساب پیدا نشد؛ دوباره وارد شو" });
+      }
       if (!Number.isSafeInteger(account.cash) || account.cash < 0) account.cash = 10000;
       if (!Number.isSafeInteger(account.bank) || account.bank < 0) account.bank = 0;
 
@@ -362,6 +392,32 @@ wss.on("connection", ws => {
         if (message.trim()) {
           broadcast({ type: "chat", username: player.username, text: message });
         }
+      }
+
+      if (msg.type === "makeLeader") {
+        if (player.role !== "admin" && player.role !== "owner") {
+          return send(ws, { type: "error", message: "فقط ادمین اجازه تعیین لیدر دارد" });
+        }
+
+        const targetName = String(msg.username || "");
+        const target = findUser(targetName);
+
+        if (!target || target.role !== "player") {
+          return send(ws, { type: "error", message: "فقط بازیکن عادی را می‌توان لیدر کرد" });
+        }
+
+        target.role = "leader";
+        saveAccounts();
+
+        for (const online of players.values()) {
+          if (online.username === target.username) {
+            online.role = "leader";
+            send(online.ws, { type: "roleUpdated", role: "leader" });
+          }
+        }
+
+        send(ws, { type: "leaderUpdated", username: target.username });
+        return;
       }
 
       if (msg.type === "makeAdmin") {
